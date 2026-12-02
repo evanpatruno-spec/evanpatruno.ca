@@ -1,45 +1,45 @@
 {
-  "Sujet": "Infolettre - Septembre 2026",
-  "Mois": "Septembre",
+  "Sujet": "Infolettre - Novembre 2026",
+  "Mois": "Novembre",
   "Annee": "2026",
-  "Taux_BOC": "2.25%",
-  "Contenu_Article": "RMR de Montréal et de Québec : la route vers un marché plus équilibré se poursuit : L’Association professionnelle des courtiers immobiliers du Québec (APCIQ) dévoile ses données pour septembre 2026 : l'inventaire progresse de 17 % dans la RMR de Montréal (20 350 inscriptions actives) et le prix médian des unifamiliales atteint 645 500 $ (+2 %).\n\nL’immobilier résidentiel poursuit sa période de transition au Québec, mais la plupart des marchés demeurent à l’avantage des vendeurs : Le baromètre du 3e trimestre 2026 de l'APCIQ souligne que malgré l'augmentation de l'offre, les vendeurs d'unifamiliales conservent l'avantage dans l'ensemble des grands secteurs de la RMR de Montréal, tandis que le segment de la copropriété s'équilibre.\n\nPrêt hypothécaire : réservez votre taux tôt pour économiser : Analyse publiée par Protégez-Vous sur l'évolution des taux d'intérêt et l'importance de sécuriser une garantie de taux hypothécaire à l'avance pour protéger votre capacité d'emprunt.",
-  "Citation": "Quelqu'un est assis à l'ombre aujourd'hui parce que quelqu'un a planté un arbre il y a longtemps. – Warren Buffett",
-  "Astuce_Pro": "Multi-Logements : Le ratio de couverture de la dette est déterminant. Visez des revenus locatifs qui soutiennent solidement les charges d'exploitation et le financement.",
-  "Lien_Rapport": "https://dossier.evanpatruno.ca/rapports/2026-09.pdf",
-  "campaign_id": "NL-09-2026",
-  "month": "Septembre",
+  "Taux_BOC": "2.50%",
+  "Contenu_Article": "RMR de Montréal et de Québec : la route vers un marché plus équilibré se poursuit : L’Île-des-Sœurs, le 2 octobre 2026 — L’Association professionnelle des courtiers immobiliers du Québec (APCIQ) dévoile aujourd’hui ses données pour le mois de septembre 2026.\n\nRMR de Montréal : le rééquilibrage du marché gagne désormais les couronnes : L’Île-des-Sœurs, le 4 septembre 2026 — L’Association professionnelle des courtiers immobiliers du Québec (APCIQ) dévoile ses données pour le mois d’août 2026.\n\nMarché immobilier | Un pari payant sur les petites propriétés industrielles : Revue d'actualité immobilière publiée par La Presse portant sur les tendances récentes du marché résidentiel québécois.",
+  "Citation": "90% des millionnaires le sont devenus grâce à l'investissement immobilier. – Andrew Carnegie",
+  "Astuce_Pro": "Évaluation Municipale : L'évaluation foncière reflète le marché d'il y a 18 à 24 mois. Fiez-vous toujours à une analyse comparative de marché (ACM) récente sur Centris.",
+  "Lien_Rapport": "https://dossier.evanpatruno.ca/rapports/2026-11.pdf",
+  "campaign_id": "NL-11-2026",
+  "month": "Novembre",
   "year": 2026,
-  "boc_rate": "2.25%",
-  "boc_rate_val": 2.25,
+  "boc_rate": "2.50%",
+  "boc_rate_val": 2.5,
   "market_temp": "Marché Actif (Vendeurs)",
   "market_status": "Marché Actif (Vendeurs)",
   "status": "pending_approval",
-  "booking_url": "https://calendar.app.google/a37T5exmNpFfBZ6SA",
+  "booking_url": "https://calendar.app.google/NLQVyTxENHHFfzwW6",
   "facebook_url": "https://www.facebook.com/evanpatrunocourtier/",
   "instagram_url": "https://www.instagram.com/evanpatruno.immo/?hl=fr",
-  "linkedin_url": "https://www.linkedin.com/in/evan-patruno/",
+  "linkedin_url": "https://www.linkedin.com/in/evanpatruno",
   "top_articles": [
     {
       "title": "RMR de Montréal et de Québec : la route vers un marché plus équilibré se poursuit",
-      "summary": "L’Association professionnelle des courtiers immobiliers du Québec (APCIQ) dévoile ses données pour septembre 2026 : l'inventaire progresse de 17 % dans la RMR de Montréal (20 350 inscriptions actives) et le prix médian des unifamiliales atteint 645 500 $ (+2 %).",
+      "summary": "L’Île-des-Sœurs, le 2 octobre 2026 — L’Association professionnelle des courtiers immobiliers du Québec (APCIQ) dévoile aujourd’hui ses données pour le mois de septembre 2026.",
       "link": "https://apciq.ca/stats-septembre-2026-fr/",
       "source": "APCIQ"
     },
     {
-      "title": "L’immobilier résidentiel poursuit sa période de transition au Québec, mais la plupart des marchés demeurent à l’avantage des vendeurs",
-      "summary": "Le baromètre du 3e trimestre 2026 de l'APCIQ souligne que malgré l'augmentation de l'offre, les vendeurs d'unifamiliales conservent l'avantage dans l'ensemble des grands secteurs de la RMR de Montréal, tandis que le segment de la copropriété s'équilibre.",
-      "link": "https://apciq.ca/stats-t3-2026/",
+      "title": "RMR de Montréal : le rééquilibrage du marché gagne désormais les couronnes",
+      "summary": "L’Île-des-Sœurs, le 4 septembre 2026 — L’Association professionnelle des courtiers immobiliers du Québec (APCIQ) dévoile ses données pour le mois d’août 2026.",
+      "link": "https://apciq.ca/rmr-de-montreal-le-reequilibrage-du-marche-gagne-desormais-les-couronnes/",
       "source": "APCIQ"
     },
     {
-      "title": "Prêt hypothécaire : réservez votre taux tôt pour économiser",
-      "summary": "Analyse publiée par Protégez-Vous sur l'évolution des taux d'intérêt et l'importance de sécuriser une garantie de taux hypothécaire à l'avance pour protéger votre capacité d'emprunt.",
-      "link": "https://www.protegez-vous.ca/argent/pret-hypothecaire",
-      "source": "Protégez-Vous"
+      "title": "Marché immobilier | Un pari payant sur les petites propriétés industrielles",
+      "summary": "Revue d'actualité immobilière publiée par La Presse portant sur les tendances récentes du marché résidentiel québécois.",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXJvTFRDeVdmVzMtc2NuSS02d01ZZTJNZzdOR3pDQXl2NmF2b2ZQR1pLSzZvSS14dldZY09iMzBKMGJ6NHZiRXFzU1NBaHI0VHhDSUNXajNLbkEwVHNacWVaVF8zQ0xmcWhsMUFsUkt3WS1WVml2SkJsT2d2R3dRdU84RXE4Z1JmQzN4eTB0SmVpWEJrZGJOODZLZ0dIb3NzaG44TlcwUndfVmRUSFJuenVZNk5jSE1UNVpQcWZ0XzF5dGJnYW84X1Y0b0hleFFUUVZMbEJB?oc=5",
+      "source": "La Presse"
     }
   ],
-  "report_label": "Rapport de Marché - Septembre 2026",
+  "report_label": "Rapport de Marché - Novembre 2026",
   "expert_note": "Le marché s'équilibre graduellement. C'est le moment idéal pour réévaluer votre capacité de financement ou la valeur marchande de votre propriété.",
   "footer_msg": "Besoin d'une évaluation précise de votre propriété ?",
   "quick_links": [
@@ -55,41 +55,41 @@
   "articles": [
     {
       "title": "RMR de Montréal et de Québec : la route vers un marché plus équilibré se poursuit",
-      "summary": "L’Association professionnelle des courtiers immobiliers du Québec (APCIQ) dévoile ses données pour septembre 2026 : l'inventaire progresse de 17 % dans la RMR de Montréal (20 350 inscriptions actives) et le prix médian des unifamiliales atteint 645 500 $ (+2 %).",
+      "summary": "L’Île-des-Sœurs, le 2 octobre 2026 — L’Association professionnelle des courtiers immobiliers du Québec (APCIQ) dévoile aujourd’hui ses données pour le mois de septembre 2026.",
       "link": "https://apciq.ca/stats-septembre-2026-fr/",
       "source": "APCIQ"
     },
     {
-      "title": "L’immobilier résidentiel poursuit sa période de transition au Québec, mais la plupart des marchés demeurent à l’avantage des vendeurs",
-      "summary": "Le baromètre du 3e trimestre 2026 de l'APCIQ souligne que malgré l'augmentation de l'offre, les vendeurs d'unifamiliales conservent l'avantage dans l'ensemble des grands secteurs de la RMR de Montréal, tandis que le segment de la copropriété s'équilibre.",
-      "link": "https://apciq.ca/stats-t3-2026/",
+      "title": "RMR de Montréal : le rééquilibrage du marché gagne désormais les couronnes",
+      "summary": "L’Île-des-Sœurs, le 4 septembre 2026 — L’Association professionnelle des courtiers immobiliers du Québec (APCIQ) dévoile ses données pour le mois d’août 2026.",
+      "link": "https://apciq.ca/rmr-de-montreal-le-reequilibrage-du-marche-gagne-desormais-les-couronnes/",
       "source": "APCIQ"
     },
     {
-      "title": "Prêt hypothécaire : réservez votre taux tôt pour économiser",
-      "summary": "Analyse publiée par Protégez-Vous sur l'évolution des taux d'intérêt et l'importance de sécuriser une garantie de taux hypothécaire à l'avance pour protéger votre capacité d'emprunt.",
-      "link": "https://www.protegez-vous.ca/argent/pret-hypothecaire",
-      "source": "Protégez-Vous"
+      "title": "Marché immobilier | Un pari payant sur les petites propriétés industrielles",
+      "summary": "Revue d'actualité immobilière publiée par La Presse portant sur les tendances récentes du marché résidentiel québécois.",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXJvTFRDeVdmVzMtc2NuSS02d01ZZTJNZzdOR3pDQXl2NmF2b2ZQR1pLSzZvSS14dldZY09iMzBKMGJ6NHZiRXFzU1NBaHI0VHhDSUNXajNLbkEwVHNacWVaVF8zQ0xmcWhsMUFsUkt3WS1WVml2SkJsT2d2R3dRdU84RXE4Z1JmQzN4eTB0SmVpWEJrZGJOODZLZ0dIb3NzaG44TlcwUndfVmRUSFJuenVZNk5jSE1UNVpQcWZ0XzF5dGJnYW84X1Y0b0hleFFUUVZMbEJB?oc=5",
+      "source": "La Presse"
     }
   ],
   "news_list": [
     {
       "title": "RMR de Montréal et de Québec : la route vers un marché plus équilibré se poursuit",
-      "summary": "L’Association professionnelle des courtiers immobiliers du Québec (APCIQ) dévoile ses données pour septembre 2026 : l'inventaire progresse de 17 % dans la RMR de Montréal (20 350 inscriptions actives) et le prix médian des unifamiliales atteint 645 500 $ (+2 %).",
+      "summary": "L’Île-des-Sœurs, le 2 octobre 2026 — L’Association professionnelle des courtiers immobiliers du Québec (APCIQ) dévoile aujourd’hui ses données pour le mois de septembre 2026.",
       "link": "https://apciq.ca/stats-septembre-2026-fr/",
       "source": "APCIQ"
     },
     {
-      "title": "L’immobilier résidentiel poursuit sa période de transition au Québec, mais la plupart des marchés demeurent à l’avantage des vendeurs",
-      "summary": "Le baromètre du 3e trimestre 2026 de l'APCIQ souligne que malgré l'augmentation de l'offre, les vendeurs d'unifamiliales conservent l'avantage dans l'ensemble des grands secteurs de la RMR de Montréal, tandis que le segment de la copropriété s'équilibre.",
-      "link": "https://apciq.ca/stats-t3-2026/",
+      "title": "RMR de Montréal : le rééquilibrage du marché gagne désormais les couronnes",
+      "summary": "L’Île-des-Sœurs, le 4 septembre 2026 — L’Association professionnelle des courtiers immobiliers du Québec (APCIQ) dévoile ses données pour le mois d’août 2026.",
+      "link": "https://apciq.ca/rmr-de-montreal-le-reequilibrage-du-marche-gagne-desormais-les-couronnes/",
       "source": "APCIQ"
     },
     {
-      "title": "Prêt hypothécaire : réservez votre taux tôt pour économiser",
-      "summary": "Analyse publiée par Protégez-Vous sur l'évolution des taux d'intérêt et l'importance de sécuriser une garantie de taux hypothécaire à l'avance pour protéger votre capacité d'emprunt.",
-      "link": "https://www.protegez-vous.ca/argent/pret-hypothecaire",
-      "source": "Protégez-Vous"
+      "title": "Marché immobilier | Un pari payant sur les petites propriétés industrielles",
+      "summary": "Revue d'actualité immobilière publiée par La Presse portant sur les tendances récentes du marché résidentiel québécois.",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXJvTFRDeVdmVzMtc2NuSS02d01ZZTJNZzdOR3pDQXl2NmF2b2ZQR1pLSzZvSS14dldZY09iMzBKMGJ6NHZiRXFzU1NBaHI0VHhDSUNXajNLbkEwVHNacWVaVF8zQ0xmcWhsMUFsUkt3WS1WVml2SkJsT2d2R3dRdU84RXE4Z1JmQzN4eTB0SmVpWEJrZGJOODZLZ0dIb3NzaG44TlcwUndfVmRUSFJuenVZNk5jSE1UNVpQcWZ0XzF5dGJnYW84X1Y0b0hleFFUUVZMbEJB?oc=5",
+      "source": "La Presse"
     }
   ]
 }
