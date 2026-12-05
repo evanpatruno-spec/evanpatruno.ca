@@ -470,73 +470,102 @@ def get_boc_rate():
         return "2.50%"
 
 def fetch_multiprets_rates():
-    """Scrapes official Multi-Prêts Québec rates from multi-prets.com."""
-    rates = {
-        "fixe_1an": "4.79%",
-        "affiche_1an": "5.49%",
-        "fixe_2ans": "4.54%",
-        "affiche_2ans": "5.24%",
-        "fixe_3ans": "4.44%",
-        "affiche_3ans": "6.05%",
-        "fixe_4ans": "4.39%",
-        "affiche_4ans": "6.09%",
-        "fixe_5ans": "4.64%",
-        "affiche_5ans": "6.19%",
-        "fixe_7ans": "5.14%",
-        "affiche_7ans": "6.40%",
-        "fixe_10ans": "5.24%",
-        "affiche_10ans": "6.80%",
-        "variable_5ans": "3.90%",
-        "prime_rate": "4.70%",
-        "source_url": "https://www.multi-prets.com/fr/options-hypothecaires/nos-taux/",
+    """Scrapes official Multi-Prêts Québec rates from multi-prets.com (no stale fallback)."""
+    from bs4 import BeautifulSoup
+
+    primary_url = "https://www.multi-prets.com/fr/courtier-hypothecaire-marc-olivier-beaulieu-tanguay/options-hypothecaires/nos-taux/"
+    fallback_url = "https://www.multi-prets.com/fr/options-hypothecaires/nos-taux/"
+    headers = {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36'
+    }
+
+    def parse_pct(txt):
+        if not txt:
+            return None
+        m = re.search(r'(\d+(?:[.,]\d+)?)\s*%', str(txt))
+        if not m:
+            return None
+        val = float(m.group(1).replace(',', '.'))
+        if val < 1.0 or val > 15.0:
+            return None
+        return val
+
+    mapping = [
+        ("1 an", "10 an", "fixe_1an", "affiche_1an"),
+        ("2 ans", None, "fixe_2ans", "affiche_2ans"),
+        ("3 ans", None, "fixe_3ans", "affiche_3ans"),
+        ("4 ans", None, "fixe_4ans", "affiche_4ans"),
+        ("5 ans", None, "fixe_5ans", "affiche_5ans"),
+        ("7 ans", None, "fixe_7ans", "affiche_7ans"),
+        ("10 ans", None, "fixe_10ans", "affiche_10ans"),
+    ]
+
+    for url in (primary_url, fallback_url):
+        try:
+            print(f"Scraping Multi-Prêts Québec official rates ({url})...")
+            res = requests.get(url, headers=headers, timeout=15)
+            if res.status_code != 200:
+                continue
+            soup = BeautifulSoup(res.text, 'html.parser')
+            qc_blocks = soup.select('div.provinceRates[data-province="qc"]')
+            parsed = {}
+            for block in qc_blocks:
+                cols = {}
+                for col in block.select('div[class*="col-"]'):
+                    h3 = col.find('h3')
+                    if not h3:
+                        continue
+                    heading = h3.get_text(" ", strip=True).lower()
+                    items = [p.get_text(" ", strip=True) for p in col.find_all('p')]
+                    if items:
+                        if 'terme' in heading:
+                            cols['terme'] = items
+                        elif 'affich' in heading:
+                            cols['aff'] = items
+                        elif 'multi-pr' in heading:
+                            cols['mp'] = items
+                if not all(k in cols for k in ('terme', 'aff', 'mp')):
+                    continue
+                terms = cols['terme']
+                affs = cols['aff']
+                mps = cols['mp']
+                if any('1 an' in t.lower() and 'ferm' in t.lower() for t in terms):
+                    for idx, term_raw in enumerate(terms):
+                        t_low = term_raw.lower()
+                        v_our = parse_pct(mps[idx]) if idx < len(mps) else None
+                        v_aff = parse_pct(affs[idx]) if idx < len(affs) else None
+                        for needle, excl, k_our, k_aff in mapping:
+                            if excl and excl in t_low:
+                                continue
+                            if needle in t_low:
+                                if v_our is not None:
+                                    parsed[k_our] = f"{v_our:.2f}%"
+                                if v_aff is not None:
+                                    parsed[k_aff] = f"{v_aff:.2f}%"
+                                break
+                elif len(terms) == 1 and '5 ans' in terms[0].lower():
+                    v_var = parse_pct(mps[0]) if mps else None
+                    v_prime = parse_pct(affs[0]) if affs else None
+                    if v_var is not None:
+                        parsed["variable_5ans"] = f"{v_var:.2f}%"
+                    if v_prime is not None:
+                        parsed["prime_rate"] = f"{v_prime:.2f}%"
+
+            if all(k in parsed for k in ("variable_5ans", "fixe_3ans", "fixe_4ans", "fixe_5ans")):
+                parsed["live"] = True
+                parsed["source_url"] = url
+                parsed["updated_at"] = datetime.now().strftime('%Y-%m-%d')
+                print(f"  [OK] Multi-Prêts QC: Fixe 5 ans={parsed['fixe_5ans']}, Fixe 4 ans={parsed['fixe_4ans']}, Variable 5 ans={parsed['variable_5ans']}")
+                return parsed
+        except Exception as e:
+            print(f"  [Info] Erreur scraping Multi-Prêts ({url}): {e}")
+
+    print("  [Attention] Multi-Prêts indisponible ou structure modifiée -> mode fail-safe (live=False).")
+    return {
+        "live": False,
+        "source_url": primary_url,
         "updated_at": datetime.now().strftime('%Y-%m-%d')
     }
-    try:
-        print("Scraping Multi-Prêts Québec official rates...")
-        headers = {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
-        }
-        res = requests.get(rates["source_url"], headers=headers, timeout=15)
-        if res.status_code == 200:
-            soup = BeautifulSoup(res.text, 'html.parser')
-            qc_block = soup.find('div', {'class': 'provinceRates', 'data-province': 'qc'})
-            if qc_block:
-                mapping = {
-                    "1 an": ("fixe_1an", "affiche_1an"),
-                    "2 ans": ("fixe_2ans", "affiche_2ans"),
-                    "3 ans": ("fixe_3ans", "affiche_3ans"),
-                    "4 ans": ("fixe_4ans", "affiche_4ans"),
-                    "5 ans": ("fixe_5ans", "affiche_5ans"),
-                    "7 ans": ("fixe_7ans", "affiche_7ans"),
-                    "10 ans": ("fixe_10ans", "affiche_10ans")
-                }
-                for item in qc_block.select('li.ratesList-item'):
-                    title_el = item.select_one('h3.title')
-                    our_el = item.select_one('.ourRates .rate')
-                    reg_el = item.select_one('.regularRates .rate')
-                    if not title_el or not our_el:
-                        continue
-                    title_txt = title_el.get_text(" ", strip=True).lower()
-                    our_val = our_el.get_text(strip=True).replace(',', '.')
-                    reg_val = reg_el.get_text(strip=True).replace(',', '.') if reg_el else ""
-                    if "variable" in title_txt and "5 ans" in title_txt:
-                        rates["variable_5ans"] = our_val
-                        if reg_val:
-                            rates["prime_rate"] = reg_val
-                    elif "fixe" in title_txt:
-                        for term_lbl, (k_our, k_reg) in mapping.items():
-                            # Avoid matching "10 ans" with "1 an"
-                            if term_lbl == "1 an" and "10 ans" in title_txt:
-                                continue
-                            if term_lbl in title_txt:
-                                rates[k_our] = our_val
-                                if reg_val:
-                                    rates[k_reg] = reg_val
-                                break
-                print(f"  [OK] Multi-Prêts QC: Fixe 5 ans={rates['fixe_5ans']}, Fixe 3 ans={rates['fixe_3ans']}, Variable 5 ans={rates['variable_5ans']}")
-    except Exception as e:
-        print(f"  [Info] Erreur scraping Multi-Prêts ({e}), utilisation des taux QC vérifiés.")
-    return rates
 
 def main():
     all_news = []
