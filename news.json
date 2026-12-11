@@ -1,18 +1,18 @@
 {
   "news": [
     {
-      "title": "États-Unis | La banque centrale relève ses taux directeurs face à l’inflation",
-      "link": "https://www.lapresse.ca/affaires/economie/2026-12-09/etats-unis/la-banque-centrale-releve-ses-taux-directeurs-face-a-l-inflation.php?utm_source=rss&utm_medium=fil&utm_campaign=affaires",
+      "title": "Mélanie Joly « déterminée » à soutenir le retour d’un laminoir d’aluminium au Canada",
+      "link": "https://www.lapresse.ca/affaires/2026-12-10/melanie-joly-determinee-a-soutenir-le-retour-d-un-laminoir-d-aluminium-au-canada.php?utm_source=rss&utm_medium=fil&utm_campaign=affaires",
       "source": "La Presse",
-      "description": "La Réserve fédérale américaine (Fed) a relevé mercredi ses taux directeurs et signalé qu’au moins deux autres hausses risquaient d’intervenir en 2027 pour endiguer l’inflation, malgré le déni et les pressions de Donald Trump.",
+      "description": "La ministre fédérale de l’Industrie, Mélanie Joly, multiplie les discussions afin de doter le Canada d’un laminoir pour la transformation de l’aluminium. Elle observe « beaucoup d’intérêt partout » pour ce projet.",
       "cities": [],
       "category": "general"
     },
     {
-      "title": "Banque du Canada | Une pause s’annonce dans la remontée des taux",
-      "link": "https://www.lapresse.ca/affaires/economie/2026-12-09/banque-du-canada/une-pause-s-annonce-dans-la-remontee-des-taux.php?utm_source=rss&utm_medium=fil&utm_campaign=affaires",
+      "title": "Sévère repli de Wall Street",
+      "link": "https://www.lapresse.ca/affaires/marches/2026-12-10/severe-repli-de-wall-street.php?utm_source=rss&utm_medium=fil&utm_campaign=affaires",
       "source": "La Presse",
-      "description": "Après deux hausses consécutives qui ont fait grimper son taux directeur à 2,75 %, la Banque du Canada pourrait faire une pause prolongée en 2027.",
+      "description": "La Bourse de New York a encaissé un sérieux coup jeudi, prise en étau entre les perspectives de durcissement de politique monétaire et les inquiétudes autour du financement des infrastructures pour l’intelligence artificielle (IA).",
       "cities": [],
       "category": "general"
     },
@@ -21,30 +21,6 @@
       "link": "https://www.ledevoir.com/economie/1031498/quelles-seront-consequences-hausse-taux-directeur-votre-portefeuille",
       "source": "Le Devoir",
       "description": "Les prêts hypothécaires et les marges de crédit seront notamment touchés.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Un «optimisme prudent» pour le marché immobilier de 2027 au Québec",
-      "link": "https://www.ledevoir.com/economie/1031246/optimisme-prudent-marche-immobilier-2027-quebec",
-      "source": "Le Devoir",
-      "description": "Le ralentissement du marché laisse plus de temps aux acheteurs pour magasiner, selon Royal LePage.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Priorité inflation pour la Fed, indifférente aux pressions de Trump",
-      "link": "https://www.ledevoir.com/economie/1031525/fed-releve-taux-directeurs-calmer-inflation-sourde-pressions-trump",
-      "source": "Le Devoir",
-      "description": "La banque centrale prévoit au moins deux autres hausses en 2027 pour endiguer une inflation de 3,8%.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "La Banque du Canada hausse son taux directeur à 2,75%",
-      "link": "https://www.ledevoir.com/economie/1031315/banque-canada-annonce-taux-directeur-decembre",
-      "source": "Le Devoir",
-      "description": "L’inflation est trop élevée, fait valoir son gouverneur, Tiff Macklem, pour expliquer cette hausse d’un quart de point.",
       "cities": [],
       "category": "general"
     },
@@ -99,6 +75,22 @@
       "category": "general"
     },
     {
+      "title": "Vol de données chez Desjardins : un courtier immobilier reconnu coupable",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUzVYRlZLalRXN3ZsdVd3VVkwRnVJelRSSnowR3pLYjFLZERXM28yVkw4cUhiLS1UTWdKbWNnQnM2MW93UWFPSkhjVXhpcGh4bl95ZTI1UWFoWVNZUlN3cEliQk52Nk5paDVzZVRVZUw0TlVHOGxES2JJNUlhY3haMDhHV2VaMEotRncxeWN1c0s2NlNvbUFwMW5XSG1RbGpOdUJVMDYzLWZ6Y1dBN2xsNXAxTVJ1b2p1S3plSHZn?oc=5",
+      "source": "Finance et Investissement",
+      "description": "Revue d'actualité immobilière publiée par Finance et Investissement portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Croissance «modérée» attendue l'an prochain",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ISG1SeXZCZ3VRMlJuMmRDZ1B3NFoxNzBlNXhSaDZLSXpwcHBmMnhsbWZETkxfaTBrWVZncUduOEZxTlFJdFc5Y0NSR2FhaUV6dDVqYTBnczNCQ0x6Z3hrMnEzdDVwTTVqYTNESFVmZw?oc=5",
+      "source": "Journal De Levis",
+      "description": "Revue d'actualité immobilière publiée par Journal De Levis portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
       "title": "Sienna Senior Living acquiert cinq maisons de retraite au Québec pour 399M$",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbmhTU3pjU0FhWjlWUThGYndBYjJCdVZraVRwRzJSTGROSlp1bGJUbTQyeWlBX2dIUnJ2VVBualI4Nml0MlhlQ1VvOHBibWl2cXZOMTJLdGc2bWlzWnpUTGVGMlpSX1JGX2d2S1pPOU0tYmFIVE9VdHhUR2xldnlPSU00WmJuLUIyMUZYY2pmb2ZfM0U1VnE0Ml82cElocV93UDFDYlpmVDBsV2JOYmxvZURuTmo4Q20xZ1JCTmU5N1Y3bTlELWc?oc=5",
       "source": "Les Affaires",
@@ -107,18 +99,28 @@
       "category": "general"
     },
     {
-      "title": "Croissance «modérée» attendue l'an prochain",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YLVF3ckVreXdEVDNMeEZ3RlJNZlh2OGFTOUlsdjZ3UnNJTDJqZ05ScWpSbjNCYkMweEJmSEZwSGhHV3BPUW5tclE0TWQ4SC1SaFpzZnNEWDBBV0YtVV9HdjJmTWhKY1pKR2ZRTjBOVUZUVlk?oc=5",
-      "source": "Le Peuple Lotbinière",
-      "description": "Revue d'actualité immobilière publiée par Le Peuple Lotbinière portant sur les tendances récentes du marché résidentiel québécois.",
+      "title": "Le cumul d’emplois au Québec – Nouvelles tendances et état de la situation. Faits saillants",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkxtODIyLUYwSVRwWTZWNDNlM19aUG5RaTlfQkE3VVd6VmZlVkZMTTRrT21ZRW9TOWZwY2VRSzlxcjJlcHl0Nk5aVEV5NzdTT3lNTmJmWVZ2ckNPNlJ0aFFvQ0J5c2ZTYWp1N0Q4WWVlMGltcW9fTWxSckRSZXhwQWd6X0xwTGhNYlQ5ZHAyY2xWczFRVDUtWDBlMFdkT1ow?oc=5",
+      "source": "Institut de la statistique du Québec",
+      "description": "Revue d'actualité immobilière publiée par Institut de la statistique du Québec portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
     {
-      "title": "Hydro-Québec injecte 2 M$ pour favoriser la construction de logements",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYU9yQzRXOTlRTlNTMmRYRkwweTRaYXFjZHRkYWluZEtFSEpON19VZFhlOHhGMWQ3YjJzTmFfWlE1N0Npb3l1Rm9LZzhQeGFRdGNrWUlRZlRuVG15a2JxS3pxYlJ2YUlUamVySjlWYXFyN3k5OGJkTWI2VjhiaTJubkJKZGJlZUFZSEVqbUVmZXE3Q21uYUJvSndNQ0FPc0NwSXhENlo0MXhUUUZmZ2s3VA?oc=5",
-      "source": "L’Écho de la Tuque",
-      "description": "Revue d'actualité immobilière publiée par L’Écho de la Tuque portant sur les tendances récentes du marché résidentiel québécois.",
+      "title": "Ce couple de courtiers immobiliers a floué une aînée pour acheter sa maison",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS1NJcy1zcVQ3STdaRUwxSWE0NFczcG81b1QtOVlCcE00d2lkWWN3VHVVd0hvY1kzYk4yd244V3UzZzh3azU2UVNiUjdyaEtwSXFnUEFTZW9icWh1M05ySHRjWXNZSDZGaThlQllyUUR6aFhVVTZScHhrcjhXX2FBSDdLTUp4SzlUME9iZUVTZ3ZDOGI2dmwtVXZnWHZEX1psQUttTzVnUDR3cGliQTJMdENKY3p1VzZtMmo5ZGxvWXFTTS1Yang3c3duU2xnSG4w?oc=5",
+      "source": "Le Journal de Montréal",
+      "description": "Revue d'actualité immobilière publiée par Le Journal de Montréal portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [
+        "montreal"
+      ],
+      "category": "local"
+    },
+    {
+      "title": "Le président de l’Assemblée nationale se défend pour des factures impayées liées à des projets de logements abordables",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTm9wZ1JtbG1Ec0JUQkpLampiRkJLTV81d09lQTNVaTRuOE9mNHhCMzMwd0tmRHNxS3J2SXpGS1JUTWlYTVdGeWs4REktcVhNR2w4eUFlT0k5cVhqaGhFUTBJSzg1dGU2THVNVWh2OGY4bHlpSUxsOUpyWWVLclRTTXVPdDhlMjJ5ZUFUSVFZX1pCbEVGSk54Uk5LN0RLelV0bmpLZzFyYzNzMmk0VWhFOUMzTVhtUDhCbDIxOWxmZTlYU1JobnoxM05VVU10cHllMTVNeW1KeUNkcndxNkc4WWI0TU9JZ3loYlFDVHg5ZmlxUQ?oc=5",
+      "source": "Le Journal de Québec",
+      "description": "Revue d'actualité immobilière publiée par Le Journal de Québec portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
@@ -131,23 +133,7 @@
       "category": "general"
     },
     {
-      "title": "Le cumul d’emplois a plus que doublé au Québec en 25 ans",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnVJMjBMU1FDODZONEVhcVpMNTBpWkpHaTBrQUtnc1h2azdNME12N0Z3MkNyMllTcjlhX3BxaXg3Vm80RnB5WUV5ekQyMjJwX2YtSFI2M0xTVGFfTlVlLVBHSEJsYU5qSkVwc21KUURTMk9YdTAtbjM2aGE2d2NST2hCdDlETkRFcHJubGwtdDhlSDRlOWlnVEh3?oc=5",
-      "source": "TVA Nouvelles",
-      "description": "Revue d'actualité immobilière publiée par TVA Nouvelles portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Le marché locatif se détend",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmZDZEtEbVgwelBBdkJpeXo2ZV9aR3JmUDJ0aEhzMXRLa1BLelZZTmRVRy1jRmo1dEE3MElwaGI5NmJXdjQ0VGFKTWd6elJQSXV0OUpfanBrLTFPMnBWRjJJNktiRHhMVnpmZkVQdTFtbXVHTEZjclhIYk1RaVNYTXlHOUJxM19hX0o2azMtYWRrUGc?oc=5",
-      "source": "Journal De Levis",
-      "description": "Revue d'actualité immobilière publiée par Journal De Levis portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Un sommet depuis 30 ans | Le taux d’inoccupation atteint 5 % à Montréal",
+      "title": "Dossier | Taux d’inoccupation à Montréal | Un sommet depuis 30 ans (2 articles)",
       "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRm5pNHQ2ME5LM1c1VXRTTzlzNWJUS09Jb3drSGgwaXE4Y3ZyYzZWZ3lHTVNWTjRUcGpSSWRYak5CdHJzcTFkcXIwUTVVT3VreUxqejEyRjkyaDhJdloyQ2w3Z0c1XzdFY1NUbjQ2U3ROM3hmLUl1THV2V2F1VVFySjMxY21JVGJCVjViVEpyaXNlRHE1UjdyZHpCaFM3c2VkeVRwbXJmeVlvWXAzSnRSMjU3NEgyejFjTGl1X1ZUQTI0R2tZal9LSF9RYjJZOXBJamlRazMycHZsRFpfQjBDRU43aUxmX3UwalFDWXRHdTVRMTdYeFhlcU5OYlJmZ3pqYjlfWjVzNVF1YzBBcFZTVDNyVVoydlF4MEE?oc=5",
       "source": "La Presse",
       "description": "Analyse publiée par La Presse sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
@@ -158,9 +144,19 @@
     },
     {
       "title": "Mise de fonds: un gouffre entre Montréal et le reste du Québec",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmY2WkFua2xOTlhaS0RtcEo5c0RtSDBHT19VbktnME9sQktpczg0TnlHQ3JqRUhTTEItSlk2MWZHYWNQeDRHWDd1TG5xd0Z2ZzhsMU43bVcxR2h6YkpweFBMS2V1QjVNanBGWi04YVljNUxSYVZ3dlN0Y05KOUJlQ3NNRjRlN3dVR3FKRnNrR3lWVmpDVHRYcjluTVBVNjd4YWwtcTBQTnZVeVJaaVp3Uk1kS2lEUmYxcFpjdWNR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmFaR09TZ1FuZ3hSVEp2UXZoYXVYVlNwbkJhUmYtQmk4bzlqbE1ZZGdsWDk4QVBXUnNqdTFzclVqTUdWdWI1eXk5T0ZEZFlOM0ZISjRVVEw1RkRTOXFyT3k5eWJFME0yYzZ4OWlWeXpYcW1XdDhBWE1VbWw3TkppMUxPd3VXbkNua2I4eFlrajUtLS1VLWhIcVE2My1wNlVDYmdOS3pVMlJONUNJUzlGSWo4aXgwbG4zbFRIM05ROV9sQTJY?oc=5",
       "source": "Les Affaires",
       "description": "Revue d'actualité immobilière publiée par Les Affaires portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [
+        "montreal"
+      ],
+      "category": "local"
+    },
+    {
+      "title": "Vers un marché équilibré pour la copropriété en 2027",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWFFiaGR2VWIzb3ZsV2NNazd1bTFnZUtJLVljMkdhc2lvNVVlcGtFT29VNFR1bDJTb2lCcklTcjlyYlRwZ3ZfX0ZSc0tMX1VrY1A5aWZQd184bnFXb1NudFF6cS1Kb05SVkFKNnF2NE40UDRZbTJhYTFXNUprV2gtaHF4Vm04aDIzdC1pUE5BeUN6TXVSb21LaXpFU0xZdw?oc=5",
+      "source": "Le Journal de Montréal",
+      "description": "Revue d'actualité immobilière publiée par Le Journal de Montréal portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [
         "montreal"
       ],
@@ -187,10 +183,36 @@
       "category": "local"
     },
     {
-      "title": "Hausse des tarifs d’Hydro-Québec | Les centres de données défendent leur cause",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnp3QzlxckpELVo1cF9oYWhvZ3JRTFBoSFQtaUl5M3AySFFEeElmVFFFUC00VHhId0FQNUdQa1lDeFhYY3BJaFhKRUJzUVkzR2RNZ2RCMDgwNFZVTHVYR2ExUEU1WWZaUUlxa2hBb3JnTW9NRE92QTlnbFdoa3lyei16enl1NkJPSUlUZnhDTWE4eWFMTExwUGlzTWhJWm41aUlNZkZaMDJjS2ctbDZVcFU0c1NfSkxGbmJBN01pUDBjZw?oc=5",
-      "source": "La Presse",
-      "description": "Revue d'actualité immobilière publiée par La Presse portant sur les tendances récentes du marché résidentiel québécois.",
+      "title": "Logement : un taux d’inoccupation de 5 % à Montréal, un sommet en 30 ans",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTjNDOFE2bTdDQnY5WmVwNkdPQTQ0M1Y4aGtDVmFPWVZRWVlaN3BqWk5SOGlEWk1PcDBCTUw4MVg0ejRycm5mbm85U1RfZndmLVdaVkhDU1dNajh6cmZLMlM3Mlp4eGh2Z0NfaUdhenZ5WWY2VmdOV18yOXNocWNJVER3cDRmaG5abHQtTlk1M3lDN3dwZXB2Qy1OUjlneXM?oc=5",
+      "source": "Radio-Canada",
+      "description": "Analyse publiée par Radio-Canada sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "cities": [
+        "montreal"
+      ],
+      "category": "local"
+    },
+    {
+      "title": "Hydro-Québec injecte 2 M$ pour favoriser la construction de logements",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYU9yQzRXOTlRTlNTMmRYRkwweTRaYXFjZHRkYWluZEtFSEpON19VZFhlOHhGMWQ3YjJzTmFfWlE1N0Npb3l1Rm9LZzhQeGFRdGNrWUlRZlRuVG15a2JxS3pxYlJ2YUlUamVySjlWYXFyN3k5OGJkTWI2VjhiaTJubkJKZGJlZUFZSEVqbUVmZXE3Q21uYUJvSndNQ0FPc0NwSXhENlo0MXhUUUZmZ2s3VA?oc=5",
+      "source": "L’Écho de la Tuque",
+      "description": "Revue d'actualité immobilière publiée par L’Écho de la Tuque portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Le marché locatif se détend",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmZDZEtEbVgwelBBdkJpeXo2ZV9aR3JmUDJ0aEhzMXRLa1BLelZZTmRVRy1jRmo1dEE3MElwaGI5NmJXdjQ0VGFKTWd6elJQSXV0OUpfanBrLTFPMnBWRjJJNktiRHhMVnpmZkVQdTFtbXVHTEZjclhIYk1RaVNYTXlHOUJxM19hX0o2azMtYWRrUGc?oc=5",
+      "source": "Journal De Levis",
+      "description": "Revue d'actualité immobilière publiée par Journal De Levis portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Le cumul d’emplois a plus que doublé au Québec en 25 ans",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnVJMjBMU1FDODZONEVhcVpMNTBpWkpHaTBrQUtnc1h2azdNME12N0Z3MkNyMllTcjlhX3BxaXg3Vm80RnB5WUV5ekQyMjJwX2YtSFI2M0xTVGFfTlVlLVBHSEJsYU5qSkVwc21KUURTMk9YdTAtbjM2aGE2d2NST2hCdDlETkRFcHJubGwtdDhlSDRlOWlnVEh3?oc=5",
+      "source": "TVA Nouvelles",
+      "description": "Revue d'actualité immobilière publiée par TVA Nouvelles portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
@@ -203,26 +225,10 @@
       "category": "general"
     },
     {
-      "title": "Le nombre de travailleurs cumulant plusieurs emplois a doublé",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbzFxejFCSXdpdmR6WnVFS2t1cTVzZHRDRmdEWkd0THZFYzFsWHBkbWZFTE9NU3czRk5EOGVHbWhKNU9KcEFBeVpITTBWVVpGelgtdnRFNWdhNVNYT2dtcG9ObGtpMlhZaUwycE5PWERZdTQxNGd4cE1SWGlYRzNvLUNrTnRmQ1c3UGxlbUVsOXBfNWptYXczQjh6clBZal9LNnNBcUZITmFBSV9JY1R4U3htWVVDRERmTmM2a3B3?oc=5",
-      "source": "Journal Métro",
-      "description": "Revue d'actualité immobilière publiée par Journal Métro portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Le chiffre du jour: 27 étages",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMVzcyblNPdW05ZngzQnY1bkhma21xTHg5LU1raERGTmNRelhnS3hfY29SLWRrMjFPeGtydUpQS194M3Vfc1EtZUdqbVNjT3F5dHZRUTdTQWZLek9xTDRzZ2NGdlBfaGJUbjdoNDB6VGcyNG5jRkJackVqcw?oc=5",
-      "source": "Journal Le Carrefour de Québec",
-      "description": "Revue d'actualité immobilière publiée par Journal Le Carrefour de Québec portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Le nombre d’appartements disponibles augmente (mais ça reste cher)",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2RQai1KZU5uRHpsbVhQU2t1bkZxdFRVc3o0R3h3eWNHYnB1V1Jfcjg0Y1ZvUkFjbTNBWUtxMzJLWDJwVlM5SmY1dVhYM0ZUakUxSlZ0aXRQemt2Zm9aNDR1NC04dzV3eDRFOVBZM1ZlWXQyVklqRnUwUjNEWU12N2lPczZpNmV0YXMwM3NheW5QZHJ5MHZwTURLc0VrMHVDZXRRbXlpRjZ3YV9mOWc?oc=5",
-      "source": "Radio-Canada",
-      "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
+      "title": "MRC DE MANICOUAGAN La MRC adopte son premier inventaire du patrimoine immobilier",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzl2MlZ1aFpUS2J3NFpGWTNpVWc3LXYyR0dBUzFwMm5UclNBZW5sSk9qTW9MQVp2R0VCQVF2akU1eFROblQzX3A1SVBuS0U5MElVd2RCUFhHYkkxbzQtZC12LWRuc1RJdVE4MmwwdVBTM3RZRk9jSkg4NUtvVlh2MnBJRjRPMmdGcXFUMzNGeFhPdzNabW5sanVtRlV5bU1OVHFWZGpmdmdpR0M5d0lQTXRNSjNRSnRqNDVHaUVkbFBOV21faVhuUTBSRzE?oc=5",
+      "source": "rimq.qc",
+      "description": "Revue d'actualité immobilière publiée par rimq.qc portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
@@ -235,50 +241,54 @@
       "category": "general"
     },
     {
-      "title": "Tramway de Québec",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vQlppNzZoajlfMHBSeUVkTVpKVXRyMTg1ZEoxVUVZVll4bGRIMzFBcGpKX0tYeDVVSGlPOVhyWHBYRnlJT1d3RGRNaGsxZnRCODNSQmM3VGtSRWEtUGJOOGkzck1oNjlNLUZOS2ZuWkQ?oc=5",
+      "title": "Le nombre d’appartements disponibles augmente (mais ça reste cher)",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDRweW5INDJOVUM5cmQ1REhQNUkzVkNCNElxSnk1UjdVSHJjbHZRNEJ2RUpsUmdlRVh1aVl4eXg3ODNQMUQ4ZTlld2tGRm5TX1BFaEp2ajdORnpjSDdUSkVDTFlkVV9hZFJ4NllhcTNDS1N1VUowVHVNdTFLU21HeU1wcFVFVFBKeG9rbExNMzFDU09DZVBIc3ZkTHB1X1A1dUs2UUR1REVQV2lmWXc?oc=5",
       "source": "Radio-Canada",
       "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
     {
-      "title": "La croissance économique du Québec devrait s'améliorer en 2027",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQODZKVWVqT1lOVzlrLUZHMERRWnR2a1Nici1XQzREZTcyVlZRM2IxZW5oY09JZEU2dG9BSVRjV2NpU1dyU2ZQRzFpdUlXR1VwamhVUmlJRllGSFVNMmUwREJ4YmljWUtyMDJ3VHFsTUp2R3JDaGkzMnZwdE9FZDhraVB4SWVMN1RWYm5yMXNYek0xMy1RZWF0czZiYno1bUd4d3ZVWE9Nc0VuRTBmXzB0bU9HdzY?oc=5",
-      "source": "En Beauce.Com",
-      "description": "Revue d'actualité immobilière publiée par En Beauce.Com portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Le président de l’Assemblée nationale se défend pour des factures impayées liées à des projets de logements abordables",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTm9wZ1JtbG1Ec0JUQkpLampiRkJLTV81d09lQTNVaTRuOE9mNHhCMzMwd0tmRHNxS3J2SXpGS1JUTWlYTVdGeWs4REktcVhNR2w4eUFlT0k5cVhqaGhFUTBJSzg1dGU2THVNVWh2OGY4bHlpSUxsOUpyWWVLclRTTXVPdDhlMjJ5ZUFUSVFZX1pCbEVGSk54Uk5LN0RLelV0bmpLZzFyYzNzMmk0VWhFOUMzTVhtUDhCbDIxOWxmZTlYU1JobnoxM05VVU10cHllMTVNeW1KeUNkcndxNkc4WWI0TU9JZ3loYlFDVHg5ZmlxUQ?oc=5",
-      "source": "Le Journal de Québec",
-      "description": "Revue d'actualité immobilière publiée par Le Journal de Québec portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Efficacité de l’État | Pour que le passé ne soit pas garant de l’avenir",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ2JwSVltTmNBM1ZRWGx6by1CQlhLc0tIZEk5RlNMTDd5S0xSR0hLajNwMUY1dnhPNng2SkxZZ3JMSWZEWDVKR3YwNkdIX2pfa3N5MDFycmE5cWl3U2c3M3lUcGlmWXkta2UycEgxSTB6eUZLazlzVnBTaU9BOW1sVEpFekNJaFhiVVN0ZVZadk1fWXBoRl9jLTllckgwR1F3MElQWTA5UEN6T09QejY0T3p4Rk9RVTJDa3d0czg1R25RZEVFa1BpLUFacTNwN0RN?oc=5",
+      "title": "Montréal | Prendre un pas de recul avant de payer le gros prix pour un plex",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd2lWcjdRTUVPaVdDMzcxeGZuRWpoYUllb2JwU2Rmd053V1hrY1JkS29aRGNSTGk3N0VtN0h5SHlZSXFtUGpxMFl6WU5VRTlianQ0VGJXWVlwblJ2QjFOVG9HU19FdWJxUm5OZnRBR0M2bTUya2FjVGpZV1ZzaDdBOTN3dkt3WEZ2RU5xT3JfVmtlQ1llUFlfdmhydmhrVk1wdGlnbmRVQnhnODR3eVNNTHVOMUxfX3hOdjMzdlRSUzE4ODh5STU3R2g0Q0Q?oc=5",
       "source": "La Presse",
       "description": "Revue d'actualité immobilière publiée par La Presse portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [
+        "montreal"
+      ],
+      "category": "local"
+    },
+    {
+      "title": "Émission de Télé - À vos affaires",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zX1pkQWZLaFlLelA3TVVtWU5HUXE3UW4zQTVEenFxSGh6TDF5Ql9sZC1yLUNkbFotUUF0eWtiM3FMWFFqX3M0NG1sY1VDc0o2dVVLalhMZlZ5ckIzSG5LS3FB?oc=5",
+      "source": "TVA Nouvelles",
+      "description": "Revue d'actualité immobilière publiée par TVA Nouvelles portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
     {
-      "title": "Le SPVM frappe une bijouterie de Québec pour blanchiment d’argent",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU09RZ0tLd0REUE9jQXRjSVhTUDgtYzE2MmpaazlLcjhRYlczNFRRZmFMUlJKTUZWX0JNX3h5bjh0TEQ1WlV0Z1didlA4aFlsbExRNjlYeUU5R1VEZElBQ0EwdzltelVKWGtrZnZMMy1rTHVNeUpwWncyNE1Zb29OeDRpMkV3Qnd2VEgyX21JM0RaRmFMMElPWWtKT1ZVNGhfMXktUWV4clZ6S0VJUVFQZFdsZ2tpQkdrNTRRbXlEMWZfOFk?oc=5",
+      "title": "Le nombre de travailleurs cumulant plusieurs emplois a doublé",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVExlQ3ctWkNMOVk1MU1KU2hSaHdFSEhuZUZxekhSc25fSEtTN1R3RmxFVnBSMWZaRUEzbGJYUFZQR0RuUW1MYkZZSEhRQlF3N3Jza2xDUXBYazhKdEx5QXdVTjhUXy1hZjNhMXg1Nk81T0R0NWtGVUJVVTMzbkUwYkhBbWhJZUQzMzR5N2REMnFVclJIMXd2VGktZVR2WVltRjZwVFRuZHdZWUhNbUk4QzJRdHFva0Yy?oc=5",
       "source": "Journal Métro",
       "description": "Revue d'actualité immobilière publiée par Journal Métro portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
     {
-      "title": "Mont Tourbillon : le projet résidentiel de 90 condos pourra se réaliser en 2027",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzhPSUFReGpVTU54OU9PSXFrVndmcWpFbHpMcWN6SFN2ck5BU0xIYnIzYlR1UWYxZWYtRFMtcS1mM2R6LUt3a1l4eGc3cTN1Y196S0tNaFo4bTlSRzMzb1daXzFmc3doVTc2UnJ6VTY2VXI4bkszbnJ3NllIZDMwdnpTVUNTa1BBWEFqanVyeERuUER0d09DaTN3ZnBZRkZNb09ZWF9CRUNuXzhrbDdZczFmTHNmRGVVS1Zob0xR?oc=5",
-      "source": "Le Journal de Québec",
-      "description": "Revue d'actualité immobilière publiée par Le Journal de Québec portant sur les tendances récentes du marché résidentiel québécois.",
+      "title": "Fortunes: 18 Montréalais dans le peloton",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGd5M05SU2tReW9rVERfQ3FETjVvZmVIUjJWclk0aVFCN0hJa2xMUVVSaXBvSGJfWFVBQjhhZ0lpQ1FLbU1PZTJEQV9qbjd4cFEwa3dNX2FWcXlNNzRZeTF6WGlDRlhWUzQtV0doeHJIcmlCeVFkOWlVOURsa25PS2U3RFVpVm80VDcxSTBiVEE4cnNoeEgxWEY2MjZpTjhFVUR1TVhWZWw?oc=5",
+      "source": "La Presse",
+      "description": "Revue d'actualité immobilière publiée par La Presse portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [
+        "montreal"
+      ],
+      "category": "local"
+    },
+    {
+      "title": "La Presse | Marie-Eve Fournier",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ha2RtREZsc0hsNy0zS2QwTF9EVGY1NU9oSlJINUdxYTQ0WDBQRVdtbldtaGlmX3pkbDNiY2ZocFA3YmY5ejJockFmS0lPUGFsUl83SnFGcFhKMGhmWmU4?oc=5",
+      "source": "La Presse",
+      "description": "Revue d'actualité immobilière publiée par La Presse portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
@@ -287,6 +297,22 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWlhY21oZTQzNDBTVUV3Q1VfRmUtQzJ3WWJFcXh0YlJyU3NrT1RpNTFaR190amxmOXltaUlIa1dSdnVXUVhFbGxicVplOG5ZVDA3ME14d3UwekJTelc4R2hHTGNpbzBMOHZVSTBrUmJzTnlyOWNSOWVCRHZFS19Na19IaXRLZ1JlQUs5OEhEYlZmNkpmRS1DQTl3SHZydU03aHNDVEdtSDQ5ZWswaEpSNEJhUQ?oc=5",
       "source": "La Presse",
       "description": "Revue d'actualité immobilière publiée par La Presse portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Appartements à louer à Québec : la Société immobilière Bélanger lance un site pensé pour le mobile",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMmU5MnRaV1g5VF9nWEVjdW9PcTIta3JFWU91UlBYQmJZc0g4OTZ6dnM3M3hnNS1HMXRyYWVtVFdOYkNjdHVKWWRRSXppa1FPSUVLb1lGVUxjaUc1Z1ZkSGR5eEc0V2RZOXdvQkVHdV9YVmJaMXpELVpzTUNlRU9zX25XcjNPLTQ2QVBpWWlHaUpzdUpUWmhLc1FjN1Nhc2JIOGpDMlN3UVR2dXM4ZGxSUk9qekFnTkNSdE1XMUQzRnNteWIzUUlldmRCX0ZHZmxPZ0p3emVHbEFyd2J1X0dBQjNMU3pHTk0?oc=5",
+      "source": "PR Newswire Canada",
+      "description": "Revue d'actualité immobilière publiée par PR Newswire Canada portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Liste des professions en demande au Québec",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51UWhzSGk3Y0VpSGh0UVdwZTVFbExNZURkb2pPQzJtMVFtaHgzWDZvYTF3R2x4NWt0NEFvNGRRZGVWYmhrdUJ3dHFCVW44QzhfMDZuQW5SZVpsZ2FHUHpRWm9vRDFFekdaYXh3NERvUWlkN1dUU0FOeA?oc=5",
+      "source": "Immigrer.com",
+      "description": "Revue d'actualité immobilière publiée par Immigrer.com portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
@@ -304,54 +330,22 @@
       "category": "local"
     },
     {
-      "title": "Un projet de maison de chambres crée des remous dans Saint-Sacrement",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnlLa0xQcUdhNzdFVmtfd0JVV2FnOEhmUjVwR0xZZUdDTGhuNUluNUF1eVcxTm1NY0xRS0JFTHA1OF9scW5VNmgzLU1waW9VVWhGbE5kdURxX0RVVS1CRmtDbDBfaFBlN3FKNGg1bDAzYWt1UUh1V0N2YjJBMFhaVFA4ZXhnNGxvWXRhbHRLdmNCLXpac2NWMnYxZktjNlU?oc=5",
-      "source": "Monmontcalm",
-      "description": "Revue d'actualité immobilière publiée par Monmontcalm portant sur les tendances récentes du marché résidentiel québécois.",
+      "title": "Une nouvelle tour de 40 étages au centre-ville",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTHp2QVlZNlBNZUQwQk9JSmp3UFNxZkZHV3FWNEVxY3RTWUpMYWVQdUdLeHpnUHFPZ25OT3ZoUFB3bEVDcWljMFRMNS1NMUVJZmgxMDBNM3V6d3BQVDBHMUJpUnZsRXdnSkVuU3BGZXFhV1c2QVZOcGZOdm1sRVpYcUhVcjEyUDdzY0dwMDliV2NBU1ZMM3Zwd0RlcFc2aWk1WmhNTUc5OE9DLU9yQk81ZmsxMUhzV1ZCN2FPUHRGVHlUZw?oc=5",
+      "source": "La Presse",
+      "description": "Revue d'actualité immobilière publiée par La Presse portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
     {
-      "title": "Liste des professions en demande au Québec",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51UWhzSGk3Y0VpSGh0UVdwZTVFbExNZURkb2pPQzJtMVFtaHgzWDZvYTF3R2x4NWt0NEFvNGRRZGVWYmhrdUJ3dHFCVW44QzhfMDZuQW5SZVpsZ2FHUHpRWm9vRDFFekdaYXh3NERvUWlkN1dUU0FOeA?oc=5",
-      "source": "Immigrer.com",
-      "description": "Revue d'actualité immobilière publiée par Immigrer.com portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Prévisions relatives aux taux hypothécaires au Canada 2026-2030",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSDA4TEJtQ3kwb3BNdTZCOVBRRXpoc1dIQ1NIUl9uekJTT1Y1TlVjN3g4UGxqUjZzWDk4UC05NjliM19JWFV1X3lXc1BLNFVFUUxleV9ldE1FcWRWS3NtSHl3UXAyM3E0cG1PS2E1ZGNrTmtXeEl2Y2VhRmJfUWNzTV95WVRRN25RdDd2NTdsQndzMWZDbmtv?oc=5",
-      "source": "nesto.ca",
-      "description": "Analyse publiée par nesto.ca sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "PEQ : des centaines de manifestants réclament une réouverture à Montréal",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXg4MElocXhtOTBwQTgyZlJZUWM5a3YzREoteHluanljTGdFczVaNWZkWUNzRENwOEphOGVsb0pCZzBQS01lTnJQbjgtOGpmQ0tIR3BISncxOEpqNjJSVGZGaDF2OFl4cHd4eU9UYnpxRzZzd3pIeE96REhTcGUxS1ZaZzI?oc=5",
-      "source": "Immigrer.com",
-      "description": "Revue d'actualité immobilière publiée par Immigrer.com portant sur les tendances récentes du marché résidentiel québécois.",
+      "title": "Transaction de la semaine: maison vendue après deux ans pour presque la moitié du prix espéré",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFNIS0dMaEpUZFhmMmdJc2hqd204aDhCSWUwcDRmYnBHUTBRVXhQWFdNOUdiSzdfN1dEcGNFa2ZUbUF3WDJtZm8zRnpwSGVpYU91NkJmWnVIQ0dnM2JFMzFqNFI0STRiSEdNV0laMUluODN5S1Q2Mmk3c09nVnNxZFA0NjJ4UEplNjJneDJNWDJheXMxdDkzVlk0QW8zZFlaNjlFeXRJcEpPc2tyamk1RXVlcURqelZiWTVXRnY1UGo2QjluWUhOYw?oc=5",
+      "source": "Le Journal de Montréal",
+      "description": "Revue d'actualité immobilière publiée par Le Journal de Montréal portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [
         "montreal"
       ],
       "category": "local"
-    },
-    {
-      "title": "Immigration au Québec : la cible de 35 000 admissions inquiète les employeurs en région",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qUm9DdXhndjNQUnRyQUdadlVRNGlLcVBuVV9aTndhSGJVNERzWU14MktWbUNnX281RnFVdVZkWllmZ2lfMnVjeFNkaw?oc=5",
-      "source": "Immigrer.com",
-      "description": "Revue d'actualité immobilière publiée par Immigrer.com portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Mijanès-Donezan : l'hiver prend des airs de Québec en forêt",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzdLOEJpUVdfaW9oZXpaLUlORVFqV3dSMVlZVkZUbGkwZE9hQW9CM3cycXRQU21Ld2dKd0V5ajcxVHBRa0M4d0JQSHVRcWlEbDY2TGVBMVpNMFBxZEFWalFpY0hCMGRFN1puNFdITFRuQ1pWTU4taTRyakZ3OTJzWVg5WkN1a2V2VXdYalk5UDlvcDRvSkIycXBBczZJT2FfRVFmNl9RcVc?oc=5",
-      "source": "ladepeche.fr",
-      "description": "Revue d'actualité immobilière publiée par ladepeche.fr portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
     },
     {
       "title": "Laïcité au Québec : Wab Kinew refuse catégoriquement de s'excuser",
@@ -372,6 +366,14 @@
     {
       "title": "Essence en baisse et aides aux VÉ : quel calcul au Québec ?",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0dkbS14bEE3cWM0cm9LUzFFd3k4WFRwWkhNNVNRRHVBV0hTbG4tYXBKajhfZXlkN2hKYzBmRGJ6OHkxYnl5bXpBRl9yMjA1eHU3WmkyQ2xVZHV6Q1dtM0JIMjc3U2l5NzlOUFl0cDhUNngtNDE1SVprNUJycnlqX2FWTlBkcHZMcnBvNElydENGa093RHN3QnpMT2JRZkU?oc=5",
+      "source": "Dosya Haber",
+      "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Recyc-Québec : la PDG Emmanuelle Géhin relevée de ses fonctions",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUEZqMXBjRlVnWkoxcGc3LWhmYjZ3VUJnejlPZV8wNS1IanU2VTFOM1EtQnhZcS1EQzB0Qmd2eDVoREE4ckE4cWxFSHpiNkFhQlExVU41YnlXZExsaVNMVEpwaGZ3YmtMR2lrcklVRXVqNmNybl9hZGpsRkV5dGNEZ21GN20wTldDLUNXTzZFYzhRRjJia21EMUtCTDc4YzdxYkdjRTVIcw?oc=5",
       "source": "Dosya Haber",
       "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
@@ -418,24 +420,24 @@
       "category": "general"
     },
     {
+      "title": "Matane : la hausse des taxes grimpe à 3,4 % pour 2027",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTl9QZFMyUzN2Mkl0RW13Y2xnNFR0YjVtMXVSUk52WUU1UVZ3WW9Dckc3eUlYUGhKQ1pqYVlLdl9HSVU2UjRVNzBYakRkNElLR1RGaUNMZ04tS1J6NUVqYVNWRXk4cFE2MDFTUFdiN3MwSlFDWlg4d3E4dXUxSk1CZGtKRkFaMWRILUJKeV9SZmRHZWFjTldR?oc=5",
+      "source": "Dosya Haber",
+      "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Dune : Patrice Vermette promet un feu d'artifice visuel pour le final",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcGF6ZzJjaGpEVkNYbExTN0FMSHZOYnVaX2NEd3M4MURTZDdELXhXcGJFM21SYmM2WXNGUGstd0dlMjVlblBGSmlxcEZIay1WYWJ1akJwRkJKOXpmcFdPdGZpaXNiNUg2blZtR2RpYXNHNXJ2ZzhJdWw4SW5US0N6UlF6MExhaEFIUXFrZGdCWHhHbllSWkszN0xQY0x1ZUhySzNFUFh4bmt6Sm5sWWVN?oc=5",
+      "source": "Dosya Haber",
+      "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
       "title": "Tesla : la mise à jour de Noël 2026 ouvre Grok aux puces Intel",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3FyQlplY25kOW00SFQ3ZjZCcC1RSVB2dWVGTW9pUGhRWEt6a0cxbmY0eE1LdDJzVVU3WUt2TG51bUg4MURyYU5kVGlGUnFLMmdEdjk3ZC02MXUwZFdHV09kWnNHQnJkUEp0ZVFRd0hsbk91ZDVLallyS1R0ZV92ejFtVEZQRWFXLXA2SmR3Qzc1SFNmZlFWV0t3dTZ2U09LRGRhOV93?oc=5",
-      "source": "Dosya Haber",
-      "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Tennis: retour gagnant pour Arthur Cazaux à Copenhague",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTWthZ0wtZEQ1Ni0zb0ZFU2JJVmhTUVNKOXRIT0dKMmxCa2NmT2dKUmxfYTZaUEdheGRFdy1WSnBCVk04UmpPd2xVQjN3cmVjUWZxLUJSSmxRVmZYUE91clZ5WFF5WG9OdmRzLWpVRmZtRzFfWVh4bTZWSTVFNnR5RUlBdU1IaHF4S0R5bWExb1AxLW5fdXJqQWd1am8?oc=5",
-      "source": "Dosya Haber",
-      "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Ligue 1 sur beIN Sports : vers un supplément pour les abonnés ?",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdlhtaFdObmpqckgwS2E4dTdzM3d6VVpaTDFCVVQzbDRGNUk3YkdYTXN2TS1oZ2xtcHc1Q00yN0pNNnpsXzExdkxxUTZSTXg3MG84N3JGSzFOU0g0akhZeG12WWZNMHJQWlVkUlBNWnk1UGxiSWdHVFVDcnB3RF8xS2pGS3RZaGdTV2tQRXJKc2pRemdhVGs4S3p3TVFKTF8talJ2Sw?oc=5",
       "source": "Dosya Haber",
       "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
@@ -475,7 +477,7 @@
     },
     {
       "title": "Hausse du taux directeur : qu’est-ce que ça change?",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0RkQTNkVmM2eVAzQVhiaTJvRXhzbHhJOGd0OXJvc0t4RkNIRlNiN21WSVdGRTNFQWF6TTZBRlRvbGc3YVI5Vl92NE12Z0YybFFYVVVVV0dJbmx4UzZ2VHltTmIwRGlRRlBQSmNnQm5PZVVORW9wZVJBMlpHcGpjVTUzYVN3cXdrdlNrRGFNcVhUanc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjRBY2J2SWVGNHR3T2hmRDBsd0FLclZnTkZkY1c1Mm5LWXBqcDFlelN4SGFISkt3ZHNHdHphTDdQeWNpT2xtMjItcnl3OHlWd3FLcnN3ZnBqUy1KbmVObWM0WV9kTThxT0plYTJzbGg5ekUyM2dEUEdNa0hnWjFTVXc0VHhERUpOZFB1Q0podldWSkV6dTlFQXRNYWFsZl9BSldTOFRNT0RSUQ?oc=5",
       "source": "Radio-Canada",
       "description": "Analyse publiée par Radio-Canada sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
       "cities": [],
@@ -490,10 +492,18 @@
       "category": "general"
     },
     {
-      "title": "Émission de Télé - À vos affaires",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zX1pkQWZLaFlLelA3TVVtWU5HUXE3UW4zQTVEenFxSGh6TDF5Ql9sZC1yLUNkbFotUUF0eWtiM3FMWFFqX3M0NG1sY1VDc0o2dVVLalhMZlZ5ckIzSG5LS3FB?oc=5",
-      "source": "TVA Nouvelles",
-      "description": "Revue d'actualité immobilière publiée par TVA Nouvelles portant sur les tendances récentes du marché résidentiel québécois.",
+      "title": "Le nombre d’appartements disponibles augmente (mais ça reste cher)",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPREdoUm5pTlplMFFVMWJoYjF4bndvTktFSG04Uk0zdy1NT0ZMRnZmcVFBbjVpS1U5Zk9fU3d2a2JIX0o2RWJqbGltNGRINzZzV2ZlQ0ZiVi1GV3FYT2tuZU55WDh2QjRkVm1JNUpFYUEtNGh4MUlrblVNaTZyTkpaNXlqeXllTl90bGQ0bDNpaGFydVdFd1BZ?oc=5",
+      "source": "Radio-Canada",
+      "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Ce qu’il faut retenir des élections partielles fédérales",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUU5MFlfb2swbkR2S3NUSlpCTkpPb1BkVDZCN2N0UFhVN1VCNFh0aTJfZEZLUEFDUFRWZkRVdGNIUlVLTTV5eGZxVWpzWXZWcWNqRUg0d01IaGg3VWRaQUIySl9fS0tfZERWeFlsUGl6YVRmQ2dKRWlZSUJyakVtaDdsTmVKWkhZQnRQY0Rn?oc=5",
+      "source": "Radio-Canada",
+      "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     }
@@ -501,9 +511,9 @@
   "boc_rate": "2.50%",
   "multiprets_rates": {
     "fixe_1an": "4.79%",
-    "affiche_1an": "5.49%",
+    "affiche_1an": "5.59%",
     "fixe_2ans": "4.54%",
-    "affiche_2ans": "5.24%",
+    "affiche_2ans": "5.34%",
     "fixe_3ans": "4.44%",
     "affiche_3ans": "6.05%",
     "fixe_4ans": "4.54%",
@@ -515,10 +525,10 @@
     "fixe_10ans": "5.24%",
     "affiche_10ans": "6.80%",
     "variable_5ans": "3.95%",
-    "prime_rate": "4.70%",
+    "prime_rate": "4.95%",
     "live": true,
     "source_url": "https://www.multi-prets.com/fr/courtier-hypothecaire-marc-olivier-beaulieu-tanguay/options-hypothecaires/nos-taux/",
-    "updated_at": "2026-12-10"
+    "updated_at": "2026-12-11"
   },
   "market_stats": {
     "montreal": {
@@ -571,5 +581,5 @@
     },
     "last_quarter": "Avril 2026"
   },
-  "last_update": "2026-12-10 03:54"
+  "last_update": "2026-12-11 06:21"
 }
