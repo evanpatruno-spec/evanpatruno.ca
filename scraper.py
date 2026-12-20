@@ -14,6 +14,80 @@ TARGET_BROKERS_MAP = {
     "57868": "Sylvie Castonguay"
 }
 
+EVAN_SOLD_ARCHIVE = [
+    {
+        "mls": "23989868",
+        "title": "39, rue Réjean",
+        "url": "https://www.himalayacorp.com/fr/proprietes/vendre-39-rue-rejean.html?NoMLS=23989868",
+        "city": "Sainte-Angèle-de-Monnoir",
+        "price": "429 000 $",
+        "image": "https://immo.vrtx.co/Pic450/23989868.jpg",
+        "photos": ["https://immo.vrtx.co/Pic450/23989868.jpg"],
+        "description": "Située dans un cul-de-sac paisible et familial, cette propriété jumelée construite en 2007 offre une cour arrière intime bordée d'une haie de cèdres, sans voisin à l'arrière, avec vue sur la nature et la montagne.",
+        "specs": {
+            "Type de bâtiment": "Jumelé",
+            "Année de construction": "2007",
+            "Nombre de chambres": "3",
+            "Superficie du terrain": "711,4 m²",
+            "Taxes municipales": "2 374 $",
+            "Taxes scolaires": "211 $"
+        },
+        "brokers": "Evan Patruno",
+        "isSold": True
+    },
+    {
+        "mls": "16135578",
+        "title": "54, rue de la Saulaie",
+        "url": "https://www.himalayacorp.com/fr/proprietes/vendre-.html?NoMLS=16135578",
+        "city": "Shefford",
+        "price": "459 000 $",
+        "image": "https://immo.vrtx.co/Pic450/16135578.jpg",
+        "photos": ["https://immo.vrtx.co/Pic450/16135578.jpg"],
+        "description": "Propriété chaleureuse nichée au cœur du secteur prisé du Lab-École à Shefford, sise sur un vaste terrain de 16 699 pi² à mi-chemin entre Bromont et Granby. Aire de vie lumineuse avec foyer au propane.",
+        "specs": {
+            "Type de bâtiment": "Maison unifamiliale",
+            "Superficie du terrain": "16 699 pi²",
+            "Secteur": "Lab-École"
+        },
+        "brokers": "Evan Patruno",
+        "isSold": True
+    },
+    {
+        "mls": "21926457",
+        "title": "Propriété unifamiliale · 4 ch. & garage",
+        "url": "https://www.himalayacorp.com/fr/proprietes/vendre-.html?NoMLS=21926457",
+        "city": "Saint-Paul-de-l'Île-aux-Noix",
+        "price": "474 999 $",
+        "image": "https://immo.vrtx.co/Pic450/21926457.jpg",
+        "photos": ["https://immo.vrtx.co/Pic450/21926457.jpg"],
+        "description": "Demeure entretenue avec une rigueur exemplaire par ses uniques propriétaires depuis 1991. 4 chambres à coucher, salle de bain rénovée, garage attaché et vaste atelier intégré à proximité de la rivière Richelieu.",
+        "specs": {
+            "Type de bâtiment": "Maison unifamiliale",
+            "Nombre de chambres": "4",
+            "Garage": "Attaché + vaste atelier"
+        },
+        "brokers": "Evan Patruno",
+        "isSold": True
+    },
+    {
+        "mls": "10414317",
+        "title": "Condo de coin · Parc Michel-Chartrand",
+        "url": "https://www.himalayacorp.com/fr/proprietes/vendre-.html?NoMLS=10414317",
+        "city": "Longueuil (Le Vieux-Longueuil)",
+        "price": "360 000 $",
+        "image": "https://immo.vrtx.co/Pic450/10414317.jpg",
+        "photos": ["https://immo.vrtx.co/Pic450/10414317.jpg"],
+        "description": "Superbe condo de coin construit en 2009 directement en face du parc régional Michel-Chartrand. Deux chambres, fenestration abondante et deux terrasses privées (avant et arrière).",
+        "specs": {
+            "Type de bâtiment": "Condo de coin",
+            "Année de construction": "2009",
+            "Nombre de chambres": "2"
+        },
+        "brokers": "Evan Patruno",
+        "isSold": True
+    }
+]
+
 API_KEY = os.getenv("JSONBIN_API_KEY", "").strip()
 HARDCODED_BIN_ID = "694462e7d0ea881f4032d140"
 BIN_ID_FILE = "bin_id.txt"
@@ -130,17 +204,25 @@ def extract_properties_from_list_page(html, assigned_broker=""):
         links = re.findall(r'href="([^"]+)"', item)
         best_link = ""
         for link in links:
-            if "fr/proprietes/" in link or "proprietes/" in link:
+            if ("fr/proprietes/" in link or "proprietes/" in link) and "NoMLS=" in link:
                 best_link = link
                 break
+        if not best_link:
+            for link in links:
+                if "fr/proprietes/" in link or "proprietes/" in link:
+                    best_link = link
+                    break
         if not best_link and links:
             best_link = links[0]
-            
+
         if best_link:
             if not best_link.startswith('http'):
                 prop['url'] = "https://www.himalayacorp.com/" + best_link.lstrip('/')
             else:
                 prop['url'] = best_link
+            if "NoMLS=" not in prop['url']:
+                sep = '&' if '?' in prop['url'] else '?'
+                prop['url'] = f"{prop['url']}{sep}NoMLS={mls}"
         else:
             prop['url'] = f"https://www.himalayacorp.com/fr/proprietes/vendre-.html?NoMLS={mls}"
 
@@ -187,13 +269,28 @@ def main():
                 all_props[p['mls']] = p
         time.sleep(0.5)
 
-    # 2. Preserve archived/sold properties if present
+    # 2. Preserve archived/sold properties (explicit Evan archive + previous properties.json)
+    archived_map = {a['mls']: dict(a) for a in EVAN_SOLD_ARCHIVE}
+    for mls, arch in archived_map.items():
+        if mls in all_props:
+            all_props[mls].setdefault('title', arch.get('title'))
+            all_props[mls].setdefault('description', arch.get('description'))
+            all_props[mls].setdefault('specs', dict(arch.get('specs', {})))
+            all_props[mls]['isSold'] = True
+            all_props[mls]['brokers'] = arch.get('brokers', 'Evan Patruno')
+            if not all_props[mls].get('image'):
+                all_props[mls]['image'] = arch['image']
+            if not all_props[mls].get('photos'):
+                all_props[mls]['photos'] = list(arch['photos'])
+        else:
+            all_props[mls] = dict(arch)
+
     if os.path.exists('properties.json'):
         with open('properties.json', 'r', encoding='utf-8') as f:
             old_props = json.load(f)
         for op in old_props:
             if op.get('isSold') and op['mls'] not in all_props:
-                if op['mls'] in ['10414317', '21926457']:
+                if op['mls'] in ['10414317', '21926457', '16135578', '23989868']:
                     op['brokers'] = 'Evan Patruno'
                 all_props[op['mls']] = op
 
@@ -201,14 +298,20 @@ def main():
     final_list = []
     for mls, p in all_props.items():
         d_url = p.get('url', '')
+        if d_url and "NoMLS=" not in d_url:
+            sep = '&' if '?' in d_url else '?'
+            d_url = f"{d_url}{sep}NoMLS={mls}"
+            p['url'] = d_url
         html = fetch_html(d_url) if d_url else None
-        
+        was_archived_sold = bool(p.get('isSold'))
+
         if html:
             desc_match = re.search(r'<div id="descriptionProp".*?<div class="slideTexte">\s*(.*?)\s*</div>', html, re.DOTALL)
             if desc_match:
                 clean_desc = re.sub(r'<br\s*/?>', '\n', desc_match.group(1))
                 clean_desc = re.sub(r'<[^>]+>', '', clean_desc)
-                p['description'] = clean_desc.strip()
+                if clean_desc.strip():
+                    p['description'] = clean_desc.strip()
 
             photos = []
             photo_matches = re.finditer(r'<a href="([^"]+)" [^>]*class="fancybox"', html)
@@ -223,22 +326,38 @@ def main():
             if photos:
                 p['photos'] = photos
                 p['image'] = photos[0]
-            elif not p.get('photos'):
+            elif not p.get('photos') and p.get('image'):
                 p['photos'] = [p['image']]
 
-            p['specs'] = extract_specs_from_html(html)
+            live_specs = extract_specs_from_html(html)
+            if live_specs:
+                p['specs'] = live_specs
             default_b = p.get('default_broker') or p.get('brokers') or 'Evan Patruno'
             p['brokers'] = extract_property_brokers_strict(html, default_broker=default_b)
 
             if 'Vendu' in html or 'Sold' in html:
-                if re.search(r'<span class="prix">.*?Vendu.*?</span>', html, re.IGNORECASE | re.DOTALL) or \
+                if re.search(r'<div class="vendu"[^>]*>', html, re.IGNORECASE) or \
+                   re.search(r'<span class="prix">.*?Vendu.*?</span>', html, re.IGNORECASE | re.DOTALL) or \
                    re.search(r'<div id="infoProp">.*?Vendu.*?</div>', html, re.IGNORECASE | re.DOTALL):
                     p['isSold'] = True
         else:
             if not p.get('brokers'):
                 p['brokers'] = p.get('default_broker', 'Evan Patruno')
-            if not p.get('photos'):
-                p['photos'] = [p.get('image', '')]
+            if not p.get('photos') and p.get('image'):
+                p['photos'] = [p['image']]
+
+        if was_archived_sold:
+            p['isSold'] = True
+            if mls in archived_map:
+                arch = archived_map[mls]
+                p.setdefault('title', arch.get('title'))
+                p['image'] = arch['image']
+                if not p.get('photos'):
+                    p['photos'] = [arch['image']]
+                if not p.get('description'):
+                    p['description'] = arch['description']
+                if not p.get('specs'):
+                    p['specs'] = dict(arch['specs'])
 
         p.pop('default_broker', None)
         final_list.append(p)
