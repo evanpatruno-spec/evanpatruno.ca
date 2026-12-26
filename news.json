@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "title": "Démystifier l’économie | La recette de l’inflation",
+      "link": "https://www.lapresse.ca/affaires/economie/2026-12-26/demystifier-l-economie/la-recette-de-l-inflation.php?utm_source=rss&utm_medium=fil&utm_campaign=affaires",
+      "source": "La Presse",
+      "description": "Chaque samedi, un de nos journalistes répond, en compagnie d’experts, à l’une de vos questions sur l’économie, les finances, les marchés, etc.",
+      "cities": [],
+      "category": "general"
+    },
+    {
       "title": "Quiz | Avez-vous suivi l’actualité économique cette année ?",
       "link": "https://www.lapresse.ca/affaires/economie/2026-12-25/quiz/avez-vous-suivi-l-actualite-economique-cette-annee.php?utm_source=rss&utm_medium=fil&utm_campaign=affaires",
       "source": "La Presse",
@@ -59,28 +67,20 @@
       "category": "general"
     },
     {
-      "title": "Quand une église vend la cour de l’école d’à côté",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVZ3dWxZdEdIWUZVNGQta3ZzNUpPT2pIYkNZb294OENnQ3VGTTE4MzJ4RlZHOWZQalNfQU45UGF6WVFKVGZZeHBkNGhDYkIwYS02U1pTRGlLS0tTdWFSeS1KYjdYNEZvSEtQUXNjRGlCZ2tlel9yNmt6YjhOdlFFV3pCdE5pMkhVdTdDX3d2c0FhLVFZWThEQ3Vhb3JCVm8?oc=5",
+      "title": "Immobilier : les ventes se maintiennent au Canada en octobre | RCI",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd1VqeFliWlB1M3ZOMzNFVElqcXA4SGRXUThqUml6RzA3dEVKSUxvOVNFNy1mZV9oVkxCM2lmbExJblFuT0VINUwwZVNPYU5pWldTOUZ1ZjVjM0NYVHZqOGwwOXAtN0x3LTVLaDg2RFZPSTZ1ZVNNQ1FVcHdCMkdMbGRLRDN4dWVrWkgzWHlR?oc=5",
       "source": "Radio-Canada",
       "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
     {
-      "title": "La nouvelle ère des casse-tête",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnZWUms0bjFYMHRmbzRBekExb3NuRWpBMU1ieldGMWFHZjh1R3NLTjQyZFQ3X0c1cUszZTk0Nk1IMW9PUWJuVVVuV3ctQS16Rm5TbUFNTlF5QlBWckZmS2ozQkZwWUUyM1QtR1IyeDVtVkRDeHlxV2F6RFk1ZDFlcXN3?oc=5",
-      "source": "La Presse",
-      "description": "Revue d'actualité immobilière publiée par La Presse portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Billets pour Le Duplex à Sainte-Thérèse le 2027-04-02 19:00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVNwaXptZlplUXExSlBoMHpzOG91WnRPUExzeW9lV0M2UHdTLXozRXhXQWM3OXJBNWVSUlpSYjFrSGVjaE1SUnJiNE4wVkdlTWU4bnNvOEdaQ3JVSnFJZU1ESGlyVF9VSTJkaVdBZlRWZWRYMzV6RmN3S2tHWFJkMHFvdzNoM1BubUJ2a3pFWDZySFdydHZFLTRmbTg0eXFu?oc=5",
-      "source": "Atuvu.ca",
-      "description": "Revue d'actualité immobilière publiée par Atuvu.ca portant sur les tendances récentes du marché résidentiel québécois.",
+      "title": "Étudier à Montréal en 2027 : budget, logement et permis, au-delà du classement QS",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTVJscEVSSzZqZnprT29YdHdVRGgtN0Mxb2NMMV9sX1kxNkhFenFJMk1SbjVuem12ZmJZVzRJVWxrOEVxVFg1XzVMaDlPUl81UGJtUzlDZEoxc2x4cmpRdUR3aFNFbkJHeTNoczc0TnYwYURLejBZVGNYUWdhNGU0djR3cUJNMkk?oc=5",
+      "source": "Immigrer.com",
+      "description": "Revue d'actualité immobilière publiée par Immigrer.com portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [
-        "rive-nord"
+        "montreal"
       ],
       "category": "local"
     },
@@ -103,16 +103,6 @@
       "category": "general"
     },
     {
-      "title": "Étudier à Montréal en 2027 : budget, logement et permis, au-delà du classement QS",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTVJscEVSSzZqZnprT29YdHdVRGgtN0Mxb2NMMV9sX1kxNkhFenFJMk1SbjVuem12ZmJZVzRJVWxrOEVxVFg1XzVMaDlPUl81UGJtUzlDZEoxc2x4cmpRdUR3aFNFbkJHeTNoczc0TnYwYURLejBZVGNYUWdhNGU0djR3cUJNMkk?oc=5",
-      "source": "Immigrer.com",
-      "description": "Revue d'actualité immobilière publiée par Immigrer.com portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [
-        "montreal"
-      ],
-      "category": "local"
-    },
-    {
       "title": "Qu’est-ce qui est ouvert au jour de l’An, la veille et le lendemain?",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iaW9nbmM1LWRLWkluRzlkMkFlWDhCUDRoYnUtcktCZnl6ZGMzWk5sUDFxcWpZOWFFQkpNWHJWTUk2NUo4aFFkV1pKaTB1alc4Z3hmcVozbUJSRlVaWndFZw?oc=5",
       "source": "InfoBref",
@@ -129,8 +119,8 @@
       "category": "general"
     },
     {
-      "title": "Elles donnent une deuxième vie aux manteaux de fourrure",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa1BiMC1HLUhpV2xXOTNINnJQaWM1a29oSjdNaEdScW1jMWZ5OEJYZFNoemZNdGNsak5mVUVzS3dFWE9sLWJuOWJCRDdkN3h4X2RIU2VrdXItR0R1NGVtbUlvRVZnRWtLNk9nbUg5dmhrQlIwQkROTDFLRlVDZm40QVdwQ0R6TFVNVjJUUlpLMG1mYVZvVk9vRnJzbGJ1cEtuSXQ3Wjh5bW8za2J0N1ZaZV9qcVM?oc=5",
+      "title": "Quand une église vend la cour de l’école d’à côté",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVZ3dWxZdEdIWUZVNGQta3ZzNUpPT2pIYkNZb294OENnQ3VGTTE4MzJ4RlZHOWZQalNfQU45UGF6WVFKVGZZeHBkNGhDYkIwYS02U1pTRGlLS0tTdWFSeS1KYjdYNEZvSEtQUXNjRGlCZ2tlel9yNmt6YjhOdlFFV3pCdE5pMkhVdTdDX3d2c0FhLVFZWThEQ3Vhb3JCVm8?oc=5",
       "source": "Radio-Canada",
       "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
@@ -153,45 +143,44 @@
       "category": "general"
     },
     {
-      "title": "Transaction de la semaine: un ex-gardien de la LNH vend son chalet des Laurentides pour 6M",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeTZ2MjJFc1JlSHg1UmVabllSel9JN3VTdXVWNks3LVFOTXozdkNhb2QzLUxuNk1uLWRzQVJTNERNelZtNG1lcWUwMVVnUlpRTm1uSng2UW5vY2RpdmpGdGpwQ1RtTTBtamt2emEzQkV4S2E5dzhXaXJnYkRlWndWVnZWaE9ERzV1c3J3TUJucmhwWVRCVmpKX2dKTmJ0bjY2VlE5cXNhckNZV08xVHF4RDBKbG5YbUJlci1IajBxcXhxSjVZSkRIRDB5V3NPb3c?oc=5",
-      "source": "Le Journal de Montréal",
-      "description": "Revue d'actualité immobilière publiée par Le Journal de Montréal portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [
-        "montreal",
-        "rive-nord"
-      ],
-      "category": "local"
-    },
-    {
-      "title": "Les moments marquants de l’actualité sportive régionale de 2026",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNek1MUHFEYkdvOGVRZUs1UE9udG5XOEw5OXJ6ZzdwSlBVZ2Y1cnpyVDNHUGxDN3NBcDN0NEZUOHMwYnltbFVkcFpnU1l6WmR0SndEV28xNHNCYlVYOVNsbVpmeXZ5bFFUVTY4bHl3dTBMaVdVU2puQlU0Vnk3bVN3eTBTYzMzRzgwb3JZNDdLeUlfS1FvWGIwdTBqZDJaVUV1RVNLSjBpdzEwRnluaVM3bm9ENm9xdw?oc=5",
+      "title": "Elles donnent une deuxième vie aux manteaux de fourrure",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa1BiMC1HLUhpV2xXOTNINnJQaWM1a29oSjdNaEdScW1jMWZ5OEJYZFNoemZNdGNsak5mVUVzS3dFWE9sLWJuOWJCRDdkN3h4X2RIU2VrdXItR0R1NGVtbUlvRVZnRWtLNk9nbUg5dmhrQlIwQkROTDFLRlVDZm40QVdwQ0R6TFVNVjJUUlpLMG1mYVZvVk9vRnJzbGJ1cEtuSXQ3Wjh5bW8za2J0N1ZaZV9qcVM?oc=5",
       "source": "Radio-Canada",
       "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
     {
-      "title": "Québec : une maison cernée par un projet de 50 logements",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbENJa3kxY3hsZFdRaVNfeGVtdDY0NDRfWmlxcng1Q3Q1emVGZXlhUzJ3TDVab2k0Sm1sYnNacTNNbmhjWGJoQXl6eDdMY0l1YWVBTTVpUFhBdHZyVWtpVjNGTFhOOU9IRUFpenRsaklRQ1ROaGVSM3ZXZFFiVDVUZFNzWGV5a01rRmU0U2tIR3AtSG5zU1N1YjhMYVotUQ?oc=5",
-      "source": "Dosya Haber",
-      "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Marché de Noël L’Érable-Arthabaska : une édition record au Québec",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdzU0RXJZMkFXR041aGR5ZDg5WjhJS0JDenk2YUUzc1lWcTBxS3ZaM3g0UjV0dC1COF9URUtFMS1jS296NFhzSWJ5YkNHeHdiQTlqMjB4dHFUamJoZGJTT1B6QWpaenpDM211US00RmJaREVCWlhtMHpLbVducDJEVGxLeTN4b3V5QmVHNEUxQktPb0xoV0lpSEs2aEJjYnU1b2o3b1NDRkRuQQ?oc=5",
-      "source": "Dosya Haber",
-      "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
+      "title": "Transaction de la semaine: le cofondateur du Cirque du Soleil a vendu sa maison de campagne pour 2,37 M",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUVZHdk1BSWt1cjJzbTVYdUUtTE9Ha3Exa3VmN1BvcklNLWVsTVh6U0cwc3RCN05kNlRQOUlvU3lmUjJLaExPMk5fQ3dSdzhVdElTUVltN1pBUklUVFpYSDN0X0RSVHJxNkROSVJCLU9HTGVlSXo2QjlqNTY2cTRWVXRBLW42cGNqUHVmSC1LbllfcWI5X3JPVjNtVUMyYW15T3pqaWM0bGJVdGJzWUVVRTNJRC0zTXE2UEJ6MnlBaElMcGFvNnZGSHFRMFZtNzdPWnM3YVREQk9NZ2p4QTR3?oc=5",
+      "source": "Le Journal de Montréal",
+      "description": "Revue d'actualité immobilière publiée par Le Journal de Montréal portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [
+        "montreal"
+      ],
+      "category": "local"
     },
     {
       "title": "Rails au Québec : des villes contestent l’entente avec le CN",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlRTY0RxWDNHVjdaM1RmUFZYR0Y3ejZSWEFCMUpNRTZZNVlLTWdNOTRiYWY5QndhTmJudHpsbGpFTzhBY2IwUkJ4QzNVYnJQOG5MOF9XazkyNEU3emZaUTF2QmRsN0tab2lHdHY0SG5saTlOeWJhUWYwQi0wQWpnWmc3TWR0ak9US1dQMDVtdWtnN09uY0ZtWU0xb0daanpVa3ZV?oc=5",
       "source": "Dosya Haber",
       "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Québec : plus de 9 000 foyers toujours privés d’électricité",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0dBTThWempyZWtYeFNHVkQxNFhtcEE0TG1BNHlzZFNhYjlOaF9DaVVuX3gtMWNreXNoQ1pfZFl4bWRLbXNpUWIyOEUwdmpDNUEzQXJDOTVQR0FER3JuX0ExeEZvd1AzRnBKWm5qQS1DVnBRNWs5aFREWUQ2U3NfUjRrOUJzYklva083QUZZWEwxWUNyRHFIdW1WMXlIblprT1E?oc=5",
+      "source": "Dosya Haber",
+      "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Quand la Banque du Canada reviendra-t-elle à la ba...",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUFNDQkFocnBTcjlHMnV2dGRXNlJ0YjRnN3NVal80akh3U2hiaWNtZkRQRkJMSGVZSXNDWVJlU3BDVXNRWlFHOE5LU3Y0ODRLS0pjWERfWDR3WmhjMHFhZjJGV1h5NTY5UUxfMTB2bkJHb2twdE5Yd0NMT1FQTGJTVE5PUFQxWUc3TTRIUGZiNlVpQllaR05KU1F3T1p5Sk5sOTd0dlYweDBIYVJWclJpWFFQSHVmNTJMbTF4V2VCYkxjVVdlRE0wWnVyVUl0NmlLQnF0VE5rOElwOU56MmE0VFM1eDlvRUwxcENwSHo1cnhQb040NVRtdUduQkprYVQ3a0R4bQ?oc=5",
+      "source": "arabcanadanews.ca",
+      "description": "Analyse publiée par arabcanadanews.ca sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
       "cities": [],
       "category": "general"
     },
@@ -204,10 +193,26 @@
       "category": "general"
     },
     {
+      "title": "La Banque du Canada prévoit sa propre monnaie numérique",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1dFYmRiLWg2YVpxeXFhRHIyZkt3RkoyMXhnbGhtWFJkOTU0SXZDSzA5Q0oyNGF4blg5RXoxejRINVBUVGZNYkNKT0FtaGdPa1JMVDJSRkI2RjFLM3NkS2hfc243VWtNOHg5UmlYaVM1R1dud0JYdzgtUS1CR3NPRE5idmwzYzd3TmZJcHNlSktDM1QxZmpJcjdtc25ISFl3cDRqaVVMWnFUUQ?oc=5",
+      "source": "Finance et Investissement",
+      "description": "Analyse publiée par Finance et Investissement sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "cities": [],
+      "category": "general"
+    },
+    {
       "title": "Banque du Canada: un consensus pour la hausse du taux de décembre",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWWkyZ1ZDWUFVa3NfZDFXel9qanVTQ0U2WHdOS0xtc3VkY3JWaG0yTDdZbHVDQU4ySEpFZWhhMFFoYzM4bWFpOVRDY2lvaThTekh2ekp6R0VpX3ZiaF8zWkVMbTdDZmNwdlZkalBsUXRraFVPenFzMjV5aWVCVmVfNGJDazVnUkdzdHJKbVg0RHFVUzhPRmhULWYyVVJ1S1c1Qi1hbTFXSFpRRW9ES0UzMXl0Qm9XTlYzVGZCT2RDZw?oc=5",
       "source": "Les Affaires",
       "description": "Analyse publiée par Les Affaires sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Cyberattaques : les Canadiens ont soif d’argent liquide",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWDFvWFhJMnlzMU9NeVFZUTdZTFl1Yzg1WS01MHhYOFdYTmpuTWE1SUxoUXdVTVo2MENHX1BmQlJodkQtX19lRHZLamV1M0V2S1FtMV82ckt3eDRJUXMxSENVbVpjbW9vNklyNm90bVNVUzFiMHNuSHZQV2RlR2dvNHhoOC0?oc=5",
+      "source": "Radio-Canada",
+      "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
@@ -220,18 +225,18 @@
       "category": "general"
     },
     {
-      "title": "La Banque du Canada a envisagé de reporter sa hausse de taux à janvier",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaG1jcWU5aFNvN2xJcTJ4ajMzSWFGakhHQjZTT0NtNnZ2SUx3ajBRcUlKVm9BTUJJanBLU1drbXg2QlRnMmhjV2tlWU5vamhkb1d3OXl2dGlXczk5MnF1dXl4VW1oVkZJeFlOUWlfaXJFTVAtenZOVEVNLU1GdHhyTnNjeDFiTC1DVFlxamI0YXlVaTdGc2ZOTWRVRnc3R1NJT3JLLThJMGJNY2Q1aGRQZU5MS1BQMnZYZFdCbVJn?oc=5",
-      "source": "Canadian Mortgage Trends",
-      "description": "Analyse publiée par Canadian Mortgage Trends sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "title": "Demande accrue en billets de banque : Desjardins et la Banque du Canada se veulent rassurantes",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON2U2VG5fSFZwZ3g4YUFxMHNqWTVuWFhOZHd1ZTNjNnNtN0pFdmxZNzRtY0tJZkZqMV9mZ3dsUVNmQUFrZ2xCcHZNTGNGUkJCNjZKNEVzdUlMT1RoQVNQdXlqQVhUWWZaN01FM25NVlhYUVcwaVc5ZnlaUE1DWktCNXVkOEFGVXdVNV9xUmxlNTl2MGQzSUlFLXBac2NveW9WajFTU1p3R0ZOUkZEUm5HMm9GQWIwZzc1VGhTTXVOVDdHMHI5Qnc?oc=5",
+      "source": "Mon La Tuque",
+      "description": "Analyse publiée par Mon La Tuque sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
       "cities": [],
       "category": "general"
     },
     {
-      "title": "Demande accrue en billets de banque : Desjardins et la Banque du Canada se veulent rassurantes",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3BfUjJjdnhmbGI1VWstaDlCZTkyM2pscUltNTRPWnpPd0xRUC1hQ2I4MzRmNzhZYTNvd0NWTmhyb3ctbWFJbU1yeERpbWpJbjlJRVA4UC1wY1A1ZWk5QXFoQklLM2J1dkMzXzNaeGtoTy1sQ05ZRGhQZXQ3dmNDRGJabWtQbFhhbUlra0ZiR0RvV3FtaldGeGhHbHZPN2hrMVpOYjJpbGxoaV9PRTRkRjF1cTNsaU8wdkR2RFo5REdGZlk?oc=5",
-      "source": "Ma Beauce",
-      "description": "Analyse publiée par Ma Beauce sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "title": "La Banque du Canada a envisagé de reporter sa hausse de taux à janvier",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaG1jcWU5aFNvN2xJcTJ4ajMzSWFGakhHQjZTT0NtNnZ2SUx3ajBRcUlKVm9BTUJJanBLU1drbXg2QlRnMmhjV2tlWU5vamhkb1d3OXl2dGlXczk5MnF1dXl4VW1oVkZJeFlOUWlfaXJFTVAtenZOVEVNLU1GdHhyTnNjeDFiTC1DVFlxamI0YXlVaTdGc2ZOTWRVRnc3R1NJT3JLLThJMGJNY2Q1aGRQZU5MS1BQMnZYZFdCbVJn?oc=5",
+      "source": "Canadian Mortgage Trends",
+      "description": "Analyse publiée par Canadian Mortgage Trends sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
       "cities": [],
       "category": "general"
     },
@@ -252,50 +257,34 @@
       "category": "general"
     },
     {
-      "title": "Banque du Canada | L’année 2026 en cinq tableaux",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaWNGcEV0UE5NNTN6Qi15aTZZeGxDU3c4ZndCV3ZuNWJtS0JyMVJNSGlTbXJvcnVaTFdHOW90X2Y3WXlPUlM0VlM0dXl5SE90YVVXTDBiaFRSTkU4ODVvOE1obzBuSzFFMGFWRmR3QnRmUFR0RFhtdG94V0djRTJhdjZRc2RVdnV4UU9OeUZLZEJfTnlFTjBzaktSWWFhYVhWa295NllB?oc=5",
-      "source": "La Presse",
-      "description": "Analyse publiée par La Presse sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Cyberattaques : les Canadiens ont soif d’argent liquide",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWDFvWFhJMnlzMU9NeVFZUTdZTFl1Yzg1WS01MHhYOFdYTmpuTWE1SUxoUXdVTVo2MENHX1BmQlJodkQtX19lRHZLamV1M0V2S1FtMV82ckt3eDRJUXMxSENVbVpjbW9vNklyNm90bVNVUzFiMHNuSHZQV2RlR2dvNHhoOC0?oc=5",
-      "source": "Radio-Canada",
-      "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Quand la Banque du Canada reviendra-t-elle à la ba...",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUFNDQkFocnBTcjlHMnV2dGRXNlJ0YjRnN3NVal80akh3U2hiaWNtZkRQRkJMSGVZSXNDWVJlU3BDVXNRWlFHOE5LU3Y0ODRLS0pjWERfWDR3WmhjMHFhZjJGV1h5NTY5UUxfMTB2bkJHb2twdE5Yd0NMT1FQTGJTVE5PUFQxWUc3TTRIUGZiNlVpQllaR05KU1F3T1p5Sk5sOTd0dlYweDBIYVJWclJpWFFQSHVmNTJMbTF4V2VCYkxjVVdlRE0wWnVyVUl0NmlLQnF0VE5rOElwOU56MmE0VFM1eDlvRUwxcENwSHo1cnhQb040NVRtdUduQkprYVQ3a0R4bQ?oc=5",
-      "source": "arabcanadanews.ca",
-      "description": "Analyse publiée par arabcanadanews.ca sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Que faudrait-il pour que la Banque du Canada baisse ses taux?",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQakxmTHl6MklBX0ZlRlJFTUZIdmdiSFRtWThxbGlsRmF1ejQtUUZTNHpLdTRPbU9xSmpWeW9pb0lYSmcwR0xHLU9VblRFMlFUOFQ1Ulg1Q3NxTHdNVkc2U2F2Q3FreUJDOVhCV1U3LXBrX3YxM0ZkWlNzdVZzNkZhaWJSajJpS2F0QzRfdzVrYTVjMGphR3ZsbEZqOWNzLVQ3SWEyZmtNbW54bmdDaVRFeA?oc=5",
-      "source": "Canadian Mortgage Trends",
-      "description": "Analyse publiée par Canadian Mortgage Trends sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "title": "La Banque du Canada vise un taux d’inflation annuel entre 1 % et 3 %",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUZLOHVCVE5YWGZiVXBTdnU0SjJTc0x1V3FjWm4xb0ctWE84aUZiS2RFSmFxeHRqZWpZMVN1d3JCWmRnTGdJdE5PRVZoR0JYWGRDLTFPSEpQdnF5SDdsbTl1MkZyTW5OVGhMUFFueWJ1WU14ZU9ZbXY3UVplYzU4ZVBwWHllUWZUREZURTcxMjkzaDNZNEVRTVJxUFFwaFFyTlBxVnBLWld6bTFpc2V4dmI2OFc?oc=5",
+      "source": "Finance et Investissement",
+      "description": "Analyse publiée par Finance et Investissement sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
       "cities": [],
       "category": "general"
     },
     {
       "title": "La Société d’assurance-dépôts du Canada présente ses excuses pour la confusion",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN1E1ZzZaekNpYkxfaksyQnpERUkxb2M4T29ieHJEX0ZtNmU2WjJMRzBnZnp4Smh3UnNhbmFmNjFVamRnM195anREUFUwbDc3b1RJcnFGQkhhaG9Fa3ZSY29qXzlDa3BPdldEUmtiOUF1cGw2N2N4TEI3N2ZlcmhRVHFUaUNGX3NFU1BzVFhyYk1Na09iR0k5Z21TNkplSFNMdUlVa05lUm5tdmFaUmxGWlk2alZHenI5WHB1d0thaEJSUQ?oc=5",
-      "source": "Noovo Info",
-      "description": "Revue d'actualité immobilière publiée par Noovo Info portant sur les tendances récentes du marché résidentiel québécois.",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWVhYXBCOGZlUTVsZHVkM2NCQmpxSjZGRTgxTkp5NDVEMnZPOTRkSmVwQ1c4OHpBT0EtYVBuY1pHNnVRdFZLVG9ZS3U1dGtVa3ZwT0gxYUxPVVRaR1gxRHRJUjRYdlBGQ2JTSmxSbnZ3eWR4RlJ1UjlteGFPQUhJV09RU3JnZXVGb3lZUWtZSlU2NWQyMnN2SzRmTTRvN3FiXzl1Y2QzeDQ1S1dTTWY5WmFR?oc=5",
+      "source": "L’actualité",
+      "description": "Revue d'actualité immobilière publiée par L’actualité portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
     {
-      "title": "Ces actions ont dominé le marché au 3T",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMUFwLWprZU5pNklfc0FMazl0TWZNVFBpWlpwRHoybjVDNWVaSHl4LVVBcVlDMjBJc1pLS1BCV25GZkpNb1ZfMXpEVldVSUY3ZURMb0l2M2w3N01EeVU2cC0wYlNMVlpNSDBpVWhva2pIeGU1YzBDUS00b3ZSYW94Y2hEOGQ5T1NSd2hCNEFaaUtVZWtsNm5lNDItMXAzT1BpNk15RVltWkFPcmI3Uk1McEZkZ29Edw?oc=5",
-      "source": "Les Affaires",
-      "description": "Revue d'actualité immobilière publiée par Les Affaires portant sur les tendances récentes du marché résidentiel québécois.",
+      "title": "Banque du Canada : nouvelle hausse de taux",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWV9DcDhNc2J2a3FXRU92a2RlTE1LdHhpbGoydjZpREJGRFNHV1hwdnhZYk1SNVhTeHR4bENOSG5vaDZGQS1heEpBQlFsNWVmaUZxMUxvOHFzYVdabVZqM01MNllVOTdfOFcyZzFqNjM2NVg4X1lYNnlnRklBbVNNRW5SdHJNTUViOTIwdi1xbmdXMUxGYlE?oc=5",
+      "source": "Finance et Investissement",
+      "description": "Analyse publiée par Finance et Investissement sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Quiz | Avez-vous suivi l’actualité économique cette année ?",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXAtU2NpMFhjN19RcWY5MUJFWG1VSkR2cGc0S08wSzhUV3ZIbmhFWUxjcXJtWWd2Mlh0Nm1KVGlRRFRpUXdmTjZsMHhpaDFuZ0lDZV9vN0EycVF1SUNfeGN3TFFyTWF5SHhsNWhFTUNVcDBuMFpvQnBIMUxGVXY3MjRlZmpCNjhhSTMtUUNNSXJidWxSbVVpVDlld0F1NUJZdkhxYmtMVzRBcVdCWUNPOXFn?oc=5",
+      "source": "La Presse",
+      "description": "Revue d'actualité immobilière publiée par La Presse portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
@@ -308,10 +297,10 @@
       "category": "general"
     },
     {
-      "title": "L’hebdo hypothécaire : les ventes reculent, les taux fixes remontent",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdENKS19XUW9iOFdsRDRKQjhDNmFUaV9NeWYtdGNDNy1qQm45VEs5ZV9lZ19mQ21MRGdXZThGN2FYUUR4YWViX2NZczJBOHAtdU5kM1dtdUNCcG1JOWxhcUI2SnRBVFNTUllpZVNxbTFuT0hVaWljc1VlRjlSLUNvRlJyUDJCRVdXdzhzWGxZR015UGlHUXlOSG1TakhUeFVwbHJIc1VYTDlNX29ZTXR1VVR6M1NUZw?oc=5",
-      "source": "Canadian Mortgage Trends",
-      "description": "Analyse publiée par Canadian Mortgage Trends sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "title": "Stephen Poloz est nommé gouverneur de la Banque du Canada",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVGp0NzdQODcyd0diS3E2aDIxRGtvZ2NPaGgtQm9RWkpkblItUjJHZXJNS0FSY0FSMkhBcGM0VXpnZ3Z4M2p5TFl5THpYZjkyU29iX3dPUzVMT2kwT0U5bV93a1M5c1d0WFRDMWh5V0hxQlNUSDR4cW1heGhDNjY0Tml4UmpYM1VaLTRNWWNiNXNoRWxOUDdSV0toUTMyWEpxOW00bFF5cEpiNFNm?oc=5",
+      "source": "Finance et Investissement",
+      "description": "Analyse publiée par Finance et Investissement sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
       "cities": [],
       "category": "general"
     },
@@ -324,6 +313,14 @@
       "category": "general"
     },
     {
+      "title": "Taux directeur: la Banque du Canada opte pour le statu quo",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTFPX2FLcjBWNGN3Rk0wdW9QOFRaQURhaHRuNTBtdlNhRWNSVVdrTlZqQWtTcExrT0xmT0tELTBRZDVHaHNyMnBHWUVHSEFrZ2Y1Y3drQWotVHQtdnFQUlNoaWRiaEQtV3lQWXZBX2YyM3BaYVkydTJQMXZlOUxqQ2JFcFVOVEh4YXVjOERpZkhRejFPU0Rmb0NuM19kbS0wTHh6RjdXNlA5V21W?oc=5",
+      "source": "Finance et Investissement",
+      "description": "Analyse publiée par Finance et Investissement sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "cities": [],
+      "category": "general"
+    },
+    {
       "title": "Risque de cyberattaques : comment se préparer?",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2hCcEczbUdiYjNBUjFrSDloYWJhdkl2M2tqb2QxWnNnN0k0Z3dMNWUtTklfVFBMQU1hTHRjZU9ONFNhSEpkUVd0RWZVeHpyaGRRTGdQenF3alRQWTdZeUFNN1JjUWFKcUp0TFRfejZWc3VBRTRpYTNjQm1GRXctMThRUnhsbm1NVXdiYmRyODM?oc=5",
       "source": "Radio-Canada",
@@ -332,10 +329,34 @@
       "category": "general"
     },
     {
-      "title": "Les moments loufoques du monde sportif en 2026",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmRrQ0tncWpQOHB0clJ4YTAtU2ZrTXBYYk1Ka2NxMzNMa0IyVEQ3SEd5WEU0YTNGT0FoMlhjM0o3d0ZTamw2dDZUclFHalBycFFpTUZVOTkzUUhrTlBESWp5QnZONFNzMTlnSnhPcVJVZVVOZWgzOFh0SkdKdjRwYTZNUHRvci11MHRodnJOOA?oc=5",
-      "source": "Radio-Canada",
-      "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
+      "title": "La croissance économique du Canada devrait presque doubler d’ici 2028",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR1ZOZ0RIYkN5dmwzaWUxSHVsakl3QlY5blJZTHF3a05kRW9ScXBOS1FpTWlTQWdrSmpRTnU3RURadWhiRXE3UEFJR2kzMFptYmlVQ0tWN1NyRy1wLVVoRnhhdVFzVEhfUmlwV25qUmNvTV91Y3hDcVc1Q0pPQ1l4UWdTTTJDMHNOTlc5UGl5dW5sSlQ1NWpJaVdjaU5sLUtMSG9xSTJHeUxtdw?oc=5",
+      "source": "Les Affaires",
+      "description": "Revue d'actualité immobilière publiée par Les Affaires portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "L’hebdo hypothécaire : les ventes reculent, les taux fixes remontent",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdENKS19XUW9iOFdsRDRKQjhDNmFUaV9NeWYtdGNDNy1qQm45VEs5ZV9lZ19mQ21MRGdXZThGN2FYUUR4YWViX2NZczJBOHAtdU5kM1dtdUNCcG1JOWxhcUI2SnRBVFNTUllpZVNxbTFuT0hVaWljc1VlRjlSLUNvRlJyUDJCRVdXdzhzWGxZR015UGlHUXlOSG1TakhUeFVwbHJIc1VYTDlNX29ZTXR1VVR6M1NUZw?oc=5",
+      "source": "Canadian Mortgage Trends",
+      "description": "Analyse publiée par Canadian Mortgage Trends sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "La Banque du Canada confirme la disponibilité de r...",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUmVhWkxzQlZYSm0wZktUV0tkLW5Ia0tpWW5jV19Vb21iTFlZQkhNcE5hcTJSQ1dTdkVRTlFyTEZITUNEN2gyYmxnNTlmLV9NSEkxZGx5MDhYNkdpRnF3RXRxcDNmOWd5OW1MdzUyM3FPYndwT0JvLTdRc3RaLTRCX0wxdEI0d1M1bkpGRkVoMVpTTGREVU9wOHBndXpnTVByaTF5Y2JFVEoxM1lvWmZ1WUdVZzFoWENDYm12MDZlR0YxUnRiMFZMS3Z2ZGdhaTUxRXpLdTJ0ai0tTEp4Wll0NldXcG5tamVzRTNfQTdJTTdtVVFDN2wtMA?oc=5",
+      "source": "arabcanadanews.ca",
+      "description": "Analyse publiée par arabcanadanews.ca sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "État du marché immobilier au Canada 2026",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2RfR3p2UW5MZ2pmVXM1Smc0dFZHUzZNTG02RGMweGVIakFUdnE4bFlFd0tSaExMenRybXRWTE1FRkF5T3FMVEllODZDSHM4OThaZFZabDhlTzdSREFKOUlJNzdLLU1BXzdKVFZQMVVyNnN2SHJhRnk5ZllucW0xZTZB?oc=5",
+      "source": "nesto.ca",
+      "description": "Revue d'actualité immobilière publiée par nesto.ca portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
@@ -344,22 +365,6 @@
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaWI3YTczeFk1Wjd0aGJJYzYyMWxmWXNwU3hzTW8xU1lrczBUTXhxRjNycFRXRXVaSDNxNFdSd2x1cjdCejZpaG8tRWFoYk1HWUhjTFRLQ2dJdkNGSDBfdE1kaTFXRHVURlhxMlJxQnVlbWVZcElyVkoxT3ljNUdrdHp5c3B0SVdiQ0I4TEQwdDgtYUxUcTJRN2lqN2w2U0Z1NlEtaWVfWHhsdmVOYjRMQ3g1NEI1OVhpRUpOX1RRbnRaTjBINnhUU0swOFl0NmJtbVYyTHRqRjlXOTRSZy1YWnlybFZIdw?oc=5",
       "source": "arabcanadanews.ca",
       "description": "Revue d'actualité immobilière publiée par arabcanadanews.ca portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "La Banque du Canada évalue l'impact de l'IA sur le recrutement, tandis que le Bureau de la traduction fédéral réduit ses effectifs",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOWxTbS1USHlTdXdKUldaVDhsN3pxMXRUZlpNNHlhTFhzRE1kNTViVzNaSHRMMUR4RWpKYkNncHNPVDJ1YTh3ZW1iRU5qaGZNc1dYQUxMLUFJTDVtbzkzUGJhOGdERmxMVHBXLUR4eDg1T3lHOXE0QmEtd0pjVm9BVmdUZk5EMVZ3ZDJBeXdYbnkyQ290OGd2aEJJOXA1bjYwUU9lN254Q1hMR3duM3FobjliaFVmcjBvWTh0NDZLY1pVdw?oc=5",
-      "source": "Cryptopolitan",
-      "description": "Analyse publiée par Cryptopolitan sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Dans les coulisses de « Casse-Noisette »",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmdoX09DSTJnZ3dMcm1MbHF3VWpkT2hYQzVfNTZXQkR2NWhyNnV5UXNlbU1QN0FhcVl5VXJNTEVzTUdZQUJXS250ZU1nZXhLRVd0UzVpT2hJOXF3TnJYa2pnNENOWERUVEFsbWdxTFF6Rm52WWdvRmxPNmZWeTc0WDVsVTgwYTdmTk5HVVctQjMtN1pIU1pwRQ?oc=5",
-      "source": "Radio-Canada",
-      "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
@@ -380,10 +385,50 @@
       "category": "general"
     },
     {
+      "title": "Canada : Mark Carney, l'homme de la troisième voie face à l'Amérique de Trump et la Russie de Poutine",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQa2dXQ2lBX2FUVk4zdGVMdFU0ZldyT1ZNcUo1YTg3TTZsX2ZQdHd3c2hfYy1VV0tlY1Z2cGM2OUR2el9JRkxYQW1aQ3dTa3YzVG05RG9NYTA4UG1CNnU2OHBlUlVoSjRrZlFfMGozYm5ObHlsZXp2QkdRZGlRY25TcHNGek1mNUhJQnJGeXpuNk1nYk9wZG5FbGM5b015U3BWVjZDRXFvSVpOQ21wR2hQOGxzWGRFREZHRElxM1Q5VW5PajY0WTB4eGF1akJEZXRqVnZKQ1JZQ1F1Mmg3WkNHckE3ZEIxQQ?oc=5",
+      "source": "Les Echos",
+      "description": "Revue d'actualité immobilière publiée par Les Echos portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
       "title": "Le style de Mark Carney à la tête du Canada : une touche de PDG mondial ?",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMTFXZ0o1dk1sWlQ2TUc1TVpzRnVRd3FrRk10TXdFZW80cDlDaHJodVBsSmVIZWNUQnFaVFZmWkhVUmxIRGFIOGxjaGRDNTRPc2diU2FDVWRXbjZiQTdqaWZJRVh0WW1SYzAwc252dDdpTF9MUjhLQ285ak5sYmJmLTNoNUpKV3hTbGxMZ05yMHltZXFWZ3RGTWFBZUY5OGZLUU01UmtoWlhMbGVOdmFIWnBHZi1lZjhXUWEySTlHeXY?oc=5",
       "source": "IDNFinancials",
       "description": "Revue d'actualité immobilière publiée par IDNFinancials portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Canada : la demande de billets de banque augmente face aux risques de cyberattaques",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTERfdGlFcTFzQVN2ZEROQm9CMEo4bGQwYlpBUEhFb0hKX2x3Qk93Sjl6blR3Yk5EMFlVZlJyMXhPTE9XV3ZXb0pRbkc2R3dxajUyOGI5Z0c3UE8wdjZhVWFQOVplVGs4WlFGd1pDcjJvcDFRQlJBTVVhb2FnMmU1WGpVN0Z6Tnc3OFhpM2ZCMWdCV3RJdko2YXlZdVEyQjNMaGhYNi1WdHZrdm1RXzBmeFFoTQ?oc=5",
+      "source": "Maroc Diplomatique",
+      "description": "Revue d'actualité immobilière publiée par Maroc Diplomatique portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Décision de la Banque du Canada le 27 janvier 2027 : une nouvelle hausse ou une pause ?",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDd2Q1BmZmpOaC1kZDZBMEg4dGlpYmx0bmF1ZnNjUFRCOExuRkN4MUJEWVhYbzUzZG5PbHRTUUxoeXY0N01ZMHVhZ0JtT3Z0N3NKMkNpLVNFS0RzMGRpRkNmNV9GdGdlY2hXcTFnM2JUMWdJYlpZTlk4dWU2bDdvdWlLMWZ1V1dFa25vRHlmRlJqRmN5OG5qbGh3bFp6WHJiaFc0WA?oc=5",
+      "source": "Admirals",
+      "description": "Analyse publiée par Admirals sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Les cybermenaces au Canada ont provoqué la panique et des pénuries de liquidités.",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ILUlfb2VlSDAxaFl1TDlDRFhhZmVsd0RhU0dhVVJvU0huWmlDSGcwNXFtd1dqZXhvWVdlNTdidFYzVkFtMWRTN1VDeUh4VXhFLTVGeHpLZXJHcmdkVVphRURfRS01Tl9NQ0J2WGhjazFyc1k?oc=5",
+      "source": "HiTech.Expert",
+      "description": "Revue d'actualité immobilière publiée par HiTech.Expert portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Pénurie de liquidités au Canada amid les craintes d'attaques cybernétiques",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSlg5eUhnYi10Zm0ySUF1R0FfZEpXZmZRSmx2VS1oTlFieDRRYW5qTWhoVmtfQ1pDc0Zycl90bTVxeGlwMHhHWXlvWnRwZG1pMGl2bHUzYVpIMlgzVHYtNjZXN1g2MEVoMTZXeGxwVzhXdFZwX0JfR3EzeHc5bU9qaEpBTGhfaG53TGYtUG1UdFN2UQ?oc=5",
+      "source": "KuCoin",
+      "description": "Revue d'actualité immobilière publiée par KuCoin portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
@@ -410,6 +455,14 @@
       "description": "Analyse publiée par Dosya Haber sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
       "cities": [],
       "category": "general"
+    },
+    {
+      "title": "Canada, des guichets à court de billets après des craintes cyber",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd2lUcGJlQXdOTnZOTDZhTmhhVUU3OVY2bmZwTERiZ2VaRkJ0Z3FlQ09XVXRPVkhRbmZLMl9QVnpOVkZyT1hVSHdzcXluNmhPWmtxSkN1TjVNbm5raWp6TmNidzlSd3YtMVlSUzVVVG8wbHRwcWRxMTYxcmpORDIxYnJEUHFmV1c5Sjd5bFlpUzZycy1YT2luWFR4Zw?oc=5",
+      "source": "Linformatique.org",
+      "description": "Revue d'actualité immobilière publiée par Linformatique.org portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
     }
   ],
   "boc_rate": "2.75%",
@@ -432,7 +485,7 @@
     "prime_rate": "4.95%",
     "live": true,
     "source_url": "https://www.multi-prets.com/fr/courtier-hypothecaire-marc-olivier-beaulieu-tanguay/options-hypothecaires/nos-taux/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-26"
   },
   "market_stats": {
     "montreal": {
@@ -485,5 +538,5 @@
     },
     "last_quarter": "Avril 2026"
   },
-  "last_update": "2026-12-25 19:10"
+  "last_update": "2026-12-26 17:54"
 }
