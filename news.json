@@ -1,14 +1,6 @@
 {
   "news": [
     {
-      "title": "Wall Street ouvre en baisse à sa dernière séance de l’année",
-      "link": "https://www.lapresse.ca/affaires/marches/2026-12-31/wall-street-ouvre-en-baisse-a-sa-derniere-seance-de-l-annee.php?utm_source=rss&utm_medium=fil&utm_campaign=affaires",
-      "source": "La Presse",
-      "description": "La Bourse de New York a ouvert dans le rouge jeudi, s’apprêtant à mettre un terme à une année chahutée dans un contexte de bond des prix du pétrole et d’inquiétudes autour des valeurs de l’intelligence artificielle (IA).",
-      "cities": [],
-      "category": "general"
-    },
-    {
       "title": "Trump signe une loi interdisant la vente de voitures chinoises aux États-Unis pendant 15 ans",
       "link": "https://www.lapresse.ca/affaires/economie/2026-12-31/trump-signe-une-loi-interdisant-la-vente-de-voitures-chinoises-aux-etats-unis-pendant-15-ans.php?utm_source=rss&utm_medium=fil&utm_campaign=affaires",
       "source": "La Presse",
@@ -49,20 +41,22 @@
       "category": "general"
     },
     {
-      "title": "Réaliser son rêve d’être élu député à 24 ans",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcDVGdGhFdUtoM3RDVVg1YU56QlhnbklPQ09qWlhRSUxwa3pEZ21HbU9mMlJtQlNlUE8zM3d1RzRxM3lLeG9LeTNlb3FCejhNQW5qTWtkWkxVZl85eXh3VjVQR1REY2JhMVA2bkNLRWRqb2RWUnVqX3hEZFdWQ0dtd0dOZy1FMEl1WnRXOGxOSzZMNEJsOTFCcTQ3VjhLTWxSU2pNQUZ2YVJKZw?oc=5",
-      "source": "Radio-Canada",
-      "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
       "title": "Top 10 des actifs mondiaux en 2026 : le pétrole, le charbon et l'immobilier chinois sur le podium",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50RkZJdldMdFNxU1dxUGFTNnJXM0dENlJHblpkNUtoU3N1U2Z0RjBTUDd2YnQ5ZUJnd0dWTGFWSmRfZ0JFNVJCUEhfZF9OWnZQT1NlXzhjUQ?oc=5",
       "source": "Forex Quebec",
       "description": "Revue d'actualité immobilière publiée par Forex Quebec portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
+    },
+    {
+      "title": "Transaction de la semaine: le cofondateur du Cirque du Soleil a vendu sa maison de campagne pour 2,37 M",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUVZHdk1BSWt1cjJzbTVYdUUtTE9Ha3Exa3VmN1BvcklNLWVsTVh6U0cwc3RCN05kNlRQOUlvU3lmUjJLaExPMk5fQ3dSdzhVdElTUVltN1pBUklUVFpYSDN0X0RSVHJxNkROSVJCLU9HTGVlSXo2QjlqNTY2cTRWVXRBLW42cGNqUHVmSC1LbllfcWI5X3JPVjNtVUMyYW15T3pqaWM0bGJVdGJzWUVVRTNJRC0zTXE2UEJ6MnlBaElMcGFvNnZGSHFRMFZtNzdPWnM3YVREQk9NZ2p4QTR3?oc=5",
+      "source": "Le Journal de Montréal",
+      "description": "Revue d'actualité immobilière publiée par Le Journal de Montréal portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [
+        "montreal"
+      ],
+      "category": "local"
     },
     {
       "title": "Hommage à une employée | Médecin et avocate dévouée aux jeunes en difficulté",
@@ -79,16 +73,6 @@
       "description": "Revue d'actualité immobilière publiée par Le Courrier des Amériques portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
-    },
-    {
-      "title": "Transaction de la semaine: le cofondateur du Cirque du Soleil a vendu sa maison de campagne pour 2,37 M",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUVZHdk1BSWt1cjJzbTVYdUUtTE9Ha3Exa3VmN1BvcklNLWVsTVh6U0cwc3RCN05kNlRQOUlvU3lmUjJLaExPMk5fQ3dSdzhVdElTUVltN1pBUklUVFpYSDN0X0RSVHJxNkROSVJCLU9HTGVlSXo2QjlqNTY2cTRWVXRBLW42cGNqUHVmSC1LbllfcWI5X3JPVjNtVUMyYW15T3pqaWM0bGJVdGJzWUVVRTNJRC0zTXE2UEJ6MnlBaElMcGFvNnZGSHFRMFZtNzdPWnM3YVREQk9NZ2p4QTR3?oc=5",
-      "source": "Le Journal de Montréal",
-      "description": "Revue d'actualité immobilière publiée par Le Journal de Montréal portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [
-        "montreal"
-      ],
-      "category": "local"
     },
     {
       "title": "Enquêtes Du Syndic Et Litige Civil : Jusqu’où S’étend La Confidentialité?",
@@ -123,16 +107,16 @@
       "category": "general"
     },
     {
-      "title": "Québec : une saison touristique des fêtes stable malgré la météo",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnc4bkNkLWJyUkRjRTBHTVdIenYyN3hNcE1HZjlnYmhxUzVXOUdlQXR6Nl9Lb21iaUhSZnk3YVhWTnBYR1FrZ3ZIOENtQWVPYTI3M01kTnlRdE1Dbm9naktEbVY1aTQ4QlY3MWhlVTJvRjVNaVM5OEVMeGhZc2hlTDJ1SGxNMl9EbmdIRGNpZWQzRUhqTEt0MktPaE8tQ2V3aWFoemhPZzM?oc=5",
+      "title": "Québec : plus de 9 000 foyers toujours privés d’électricité",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0dBTThWempyZWtYeFNHVkQxNFhtcEE0TG1BNHlzZFNhYjlOaF9DaVVuX3gtMWNreXNoQ1pfZFl4bWRLbXNpUWIyOEUwdmpDNUEzQXJDOTVQR0FER3JuX0ExeEZvd1AzRnBKWm5qQS1DVnBRNWs5aFREWUQ2U3NfUjRrOUJzYklva083QUZZWEwxWUNyRHFIdW1WMXlIblprT1E?oc=5",
       "source": "Dosya Haber",
       "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
     {
-      "title": "Québec : plus de 9 000 foyers toujours privés d’électricité",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0dBTThWempyZWtYeFNHVkQxNFhtcEE0TG1BNHlzZFNhYjlOaF9DaVVuX3gtMWNreXNoQ1pfZFl4bWRLbXNpUWIyOEUwdmpDNUEzQXJDOTVQR0FER3JuX0ExeEZvd1AzRnBKWm5qQS1DVnBRNWs5aFREWUQ2U3NfUjRrOUJzYklva083QUZZWEwxWUNyRHFIdW1WMXlIblprT1E?oc=5",
+      "title": "Québec : une saison touristique des fêtes stable malgré la météo",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnc4bkNkLWJyUkRjRTBHTVdIenYyN3hNcE1HZjlnYmhxUzVXOUdlQXR6Nl9Lb21iaUhSZnk3YVhWTnBYR1FrZ3ZIOENtQWVPYTI3M01kTnlRdE1Dbm9naktEbVY1aTQ4QlY3MWhlVTJvRjVNaVM5OEVMeGhZc2hlTDJ1SGxNMl9EbmdIRGNpZWQzRUhqTEt0MktPaE8tQ2V3aWFoemhPZzM?oc=5",
       "source": "Dosya Haber",
       "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
@@ -147,16 +131,8 @@
       "category": "general"
     },
     {
-      "title": "Québec : la glace espérée pour protéger les canneberges",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWE5SWdOdUsxZDZpTTh5aW5ZWVVfVVI0Z2ZMelcySzNRVEJMWS1qRWJqelV0V21vaFNtTmptNWJ4REtTWkliamctRmpFRS1xREh4U0Z1MDhCSVVZSVRIVzc1Wkw3UUVfOFhRZmZmR1ZCOXhIWVRSMmxCVXhLRExBTFhqZ3NsS3VTc0h0b0hYNmRHX2VIcU9hMTVKbDc?oc=5",
-      "source": "Dosya Haber",
-      "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Nottingham Forest battu à United : l'autocritique d'Oliver Glasner",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTFlEeEhOTnlFd2RxQjM2ekEybFlrRTBmWmE4enJVT01fbTEzWmpXYU5FOGFZTHZWQm10U0k1QUZhSWJBSjg5QkFxQ2cxME1MQS0xMTRteHZoVFZTTmVBdXZ4OXhQb2UzbVZncHUwRnlsVFNFSEFUVEJMeFRKV1RiOTFMZldpVXlMelFPcXRmaGdGeUx1SHhnOWdiNVF5VVFlTzVmT09Fem1fazA?oc=5",
+      "title": "Wembanyama signe un record et guide les Spurs vers un 7e succès",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSE52T3lRRnRkOHJIMHI2VVBhLUdzM2tzRFJCSmg3MXJrVGlJdmdzR0NaTS1GcXV1ZWM1TzVFNC00WXJUTndFZmkybDBFZFlfNElrSGFmX3VoekVMNUc4MG5BZXRYYXZtcy1xN05BS1BfTXRKX0wtQWlHWXR4TlRnSzdQUENmYWdadlNNMVZ2X1BnZ3FmNWdPNWZ5NW5jd3hiRHlrNjdxSld2Zw?oc=5",
       "source": "Dosya Haber",
       "description": "Revue d'actualité immobilière publiée par Dosya Haber portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
@@ -171,18 +147,10 @@
       "category": "general"
     },
     {
-      "title": "La demande d’argent comptant est supérieure à la normale, selon la Banque du Canada",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2VWamhwYXVLRHRha3d1a2YzQUpJekpxUUs2UnhESTFoRkFxZzNnV05LMGJ0R3MxRE5sdmQ2cVNpVko2TUUzVjJQNjNVcWhYMkF2dnl0cE5XeHJoSFFnU0xYQWtNaVRxbUlkanU2Zlh4dXRzWDNpRlI5d0FxWWhqWTFTX0xCNTEtMXB0U3dYeFk4UmRMeVFzWGw3RWRFU1BjRkNjY1NXQUhBVjct?oc=5",
+      "title": "Chronique de Sophie Cousineau | Les dossiers chauds de 2027",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VemY1U1BoaC0wdjBnWXRZdXdYZjBNS1FQVGJWTkczZFZrbFJSY3czNGFxanFsYVV4czd0Wmg1U19uc3lwbXQ5SHZwbWYyYktDd3BYYzdMSVotcWhSNHB0OE5mSGI4WTc0b1dhbi1wTWIzMDFmUEQwQWw2MGU?oc=5",
       "source": "Le Devoir",
-      "description": "Analyse publiée par Le Devoir sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "La Banque du Canada confirme la disponibilité de r...",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUmVhWkxzQlZYSm0wZktUV0tkLW5Ia0tpWW5jV19Vb21iTFlZQkhNcE5hcTJSQ1dTdkVRTlFyTEZITUNEN2gyYmxnNTlmLV9NSEkxZGx5MDhYNkdpRnF3RXRxcDNmOWd5OW1MdzUyM3FPYndwT0JvLTdRc3RaLTRCX0wxdEI0d1M1bkpGRkVoMVpTTGREVU9wOHBndXpnTVByaTF5Y2JFVEoxM1lvWmZ1WUdVZzFoWENDYm12MDZlR0YxUnRiMFZMS3Z2ZGdhaTUxRXpLdTJ0ai0tTEp4Wll0NldXcG5tamVzRTNfQTdJTTdtVVFDN2wtMA?oc=5",
-      "source": "arabcanadanews.ca",
-      "description": "Analyse publiée par arabcanadanews.ca sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "description": "Revue d'actualité immobilière publiée par Le Devoir portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
@@ -211,18 +179,18 @@
       "category": "general"
     },
     {
-      "title": "Ce qui change pour votre portefeuille en 2027",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckFRYXhWNHN4c1BkVjlGSVBMYzNUR09POXBkU1hWWVFWVVhKbHJPcnVPc1FiUExPSm1NME44T21feWtSVE5pWUlnaVVFYnNTclAweFctVzk1d2c4ajh3cUZIQVpmcWlQdnRZYXUwRTZ0U2UwZ1FwNC15dEVoWW4yWHFTVFVJRnRRTERJVXliVGRldEdPSFFRTEhsYnAyZw?oc=5",
-      "source": "Le Devoir",
-      "description": "Revue d'actualité immobilière publiée par Le Devoir portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
       "title": "La Banque Nationale prévoit une pause de la BdC jusqu’en avril",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZWsxY0VHU3p5NElNb3EwQjhZczZfQlAtUU9KYVV5cWxEdGdhZDB0T2ZkNVRnaHMwanZJRDhhazBZSTlJX2p6enhiNzBHNU5LTUNSdzBKd1ZuU3VkYUc4aElQeENEX0VKUWd4dU5FRm1VOGZMUlZka0R4Q3BNY01OMHdoY2M1Mi1TaUNkcUdIY2JfR1RWNklTalB1RFR0RkFqX2pSS0RHc1BTSEJXdmVWTXJkMUczZE1hcWZrdnEteVk?oc=5",
       "source": "Canadian Mortgage Trends",
       "description": "Revue d'actualité immobilière publiée par Canadian Mortgage Trends portant sur les tendances récentes du marché résidentiel québécois.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Ce qui change pour votre portefeuille en 2027",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckFRYXhWNHN4c1BkVjlGSVBMYzNUR09POXBkU1hWWVFWVVhKbHJPcnVPc1FiUExPSm1NME44T21feWtSVE5pWUlnaVVFYnNTclAweFctVzk1d2c4ajh3cUZIQVpmcWlQdnRZYXUwRTZ0U2UwZ1FwNC15dEVoWW4yWHFTVFVJRnRRTERJVXliVGRldEdPSFFRTEhsYnAyZw?oc=5",
+      "source": "Le Devoir",
+      "description": "Revue d'actualité immobilière publiée par Le Devoir portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
       "category": "general"
     },
@@ -235,32 +203,16 @@
       "category": "general"
     },
     {
-      "title": "Chronique de Sophie Cousineau | Les dossiers chauds de 2027",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VemY1U1BoaC0wdjBnWXRZdXdYZjBNS1FQVGJWTkczZFZrbFJSY3czNGFxanFsYVV4czd0Wmg1U19uc3lwbXQ5SHZwbWYyYktDd3BYYzdMSVotcWhSNHB0OE5mSGI4WTc0b1dhbi1wTWIzMDFmUEQwQWw2MGU?oc=5",
-      "source": "Le Devoir",
-      "description": "Revue d'actualité immobilière publiée par Le Devoir portant sur les tendances récentes du marché résidentiel québécois.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Taux d’intérêt : toutes les options restent ouvertes, dit Macklem",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1NWalN1WmljYTR1Q3VzOE9YdnZwTnRZVGhvOHVQRUhfVzBoOUVtMVVkdkVUaFoza0RFaTZEdmc2aDFTa0h1MEhhNzJSSE5hZU11eHJINlNsbzV0bUtYc1VNb0gxMWI1U2dkWWdPcXVKSDd2NWF2VGFaWHljSF9ONWs0bFVWcnhVcGFkenRjNnZPNzhSVjEtaW5YM21kWjdYdVdyQzJZcndBWUtzdDVjU0NSSEhBcnVEQmRrQndhVUI?oc=5",
+      "title": "Bilan du marché hypothécaire canadien en 2026",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSDJaR21XVm1iemFRM2daS2tGcnMwMHJWUEt3bDJZODFqMUtaNXdjWG1IenoxZDBvb3VpSVM0WlkyVEt4U0IyR3M5eld6MGhrZERLaFhndmVMWmdDcTFtRFZnZVdiMVF2OTF4Qjg2MUtzNG9NWHJMaERxZTY3cUJ2MGxXdFY0cGI1bV9ld2d4SW9sQQ?oc=5",
       "source": "Canadian Mortgage Trends",
       "description": "Analyse publiée par Canadian Mortgage Trends sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
       "cities": [],
       "category": "general"
     },
     {
-      "title": "Décision de la Banque du Canada le 27 janvier 2027 : une nouvelle hausse ou une pause ?",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDd2Q1BmZmpOaC1kZDZBMEg4dGlpYmx0bmF1ZnNjUFRCOExuRkN4MUJEWVhYbzUzZG5PbHRTUUxoeXY0N01ZMHVhZ0JtT3Z0N3NKMkNpLVNFS0RzMGRpRkNmNV9GdGdlY2hXcTFnM2JUMWdJYlpZTlk4dWU2bDdvdWlLMWZ1V1dFa25vRHlmRlJqRmN5OG5qbGh3bFp6WHJiaFc0WA?oc=5",
-      "source": "Admirals",
-      "description": "Analyse publiée par Admirals sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
-      "cities": [],
-      "category": "general"
-    },
-    {
-      "title": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMEJWRVlQM19oSjNTSVZiVlY2OVZJU0VfbUgyZEZSblF1S1VfU3psdlBycTRuRHlIMEhmZ0VIM1hKeGxlZkFGVGphZ2owakFZVHM5Q1ZWMURqZ2xkaWo1ZEszeWZpc2tiTHBUbm81SmZWTndEUXliN2RhUmRoNnNCZWJWdjVkMXFWUllNa003bFV0SzBPNjRRV2RlUzUyUmUtNkE?oc=5",
+      "title": "Les bonnes et moins bonnes nouvelles économiques en 2027 | RCI",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRXF4Z1dfbFZqQUpOd2xWMFl6cnVJYXlNSENzUnVOajUwX3pIUW16b0x1cEVOMm1OTE5lbFBQblZHUEJwM1Qyc1hFbzNENENlR1FsaWhhcjUybU13SnNaTmJHUm9WLXotcks4UGtTeFRDdWVwQ2k5UjdBOFBHM2NZeWVhM3o5alBLR3Z5elV1NXlfYVpZQk5JbU56M1dIWDdqR1F4SldR?oc=5",
       "source": "Radio-Canada",
       "description": "Revue d'actualité immobilière publiée par Radio-Canada portant sur les tendances récentes du marché résidentiel québécois.",
       "cities": [],
@@ -275,10 +227,18 @@
       "category": "general"
     },
     {
-      "title": "Canada : hausse de la demande d'espèces après des alertes",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeExoanJORjdHZlJCUWlkaVBGd01FOUg3UXFlZHFQSnVfdEdRRVlHZFRSUXVaQ1hSYkF6TUlFTW81S2lxNnRBUlVoSERsLVdhYmd6OE0wVVZTSGFmMnc4TldTN1JXVlNLLWUtdWhEczBZdGhJM1ExZHcxUGVPSHVSbk1TTENXOHRZaDdSWkxtYnBLY083bDQtODktZEpUUnNjcFlteVJKQmp2RWJ5QUZKRUlOQkFRM084SDVrMzJlaw?oc=5",
-      "source": "KarloBag.eu",
-      "description": "Revue d'actualité immobilière publiée par KarloBag.eu portant sur les tendances récentes du marché résidentiel québécois.",
+      "title": "Taux d’intérêt : toutes les options restent ouvertes, dit Macklem",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1NWalN1WmljYTR1Q3VzOE9YdnZwTnRZVGhvOHVQRUhfVzBoOUVtMVVkdkVUaFoza0RFaTZEdmc2aDFTa0h1MEhhNzJSSE5hZU11eHJINlNsbzV0bUtYc1VNb0gxMWI1U2dkWWdPcXVKSDd2NWF2VGFaWHljSF9ONWs0bFVWcnhVcGFkenRjNnZPNzhSVjEtaW5YM21kWjdYdVdyQzJZcndBWUtzdDVjU0NSSEhBcnVEQmRrQndhVUI?oc=5",
+      "source": "Canadian Mortgage Trends",
+      "description": "Analyse publiée par Canadian Mortgage Trends sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
+      "cities": [],
+      "category": "general"
+    },
+    {
+      "title": "Les ménages mieux préparés aux hausses de taux, selon BMO",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb09qVFAzRFhsRTE4OVhvWHVaeFJIdllYdEI0SjYxSWRsYWlFS1JVWFhwX3h2eUZlcjN4WTd6OWVJQnVOd2x5UG5HNmFhWXRVdmU1YmVDRHlNRHNFWlJVQnNUUTIxaVEtSDYwQ0VnenY4N1NwTEx2eFVGNFhiNkRlaDZzOFB0RGVHVlBvVUFJSV8zY2JnZXcwY3paSXFsSWJiX183akszb1ZXUEpNbl80eklpTGx6YTVXN1E?oc=5",
+      "source": "Canadian Mortgage Trends",
+      "description": "Analyse publiée par Canadian Mortgage Trends sur l'évolution des taux d'intérêt et des conditions de financement hypothécaire au Canada.",
       "cities": [],
       "category": "general"
     },
@@ -311,7 +271,7 @@
     "prime_rate": "4.95%",
     "live": true,
     "source_url": "https://www.multi-prets.com/fr/courtier-hypothecaire-marc-olivier-beaulieu-tanguay/options-hypothecaires/nos-taux/",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-01"
   },
   "market_stats": {
     "montreal": {
@@ -364,5 +324,5 @@
     },
     "last_quarter": "Avril 2026"
   },
-  "last_update": "2026-12-31 20:22"
+  "last_update": "2027-01-01 20:39"
 }
